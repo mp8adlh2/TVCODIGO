@@ -38,6 +38,13 @@ ADMIN_IDS = []  # Ex: [123456789, 987654321]
 # Para descobrir: adicione o bot no grupo e mande /start
 ALLOWED_GROUP_IDS = []  # Ex: [-1001234567890]
 
+# ID do tópico (thread) onde o bot pode ser usado.
+# Deixe None para permitir em qualquer tópico do grupo.
+# Para descobrir o ID: abra o tópico no Telegram Web/Desktop,
+# olhe a URL — o número no final é o message_thread_id.
+# Ex: https://t.me/c/1234567890/42  →  ALLOWED_THREAD_ID = 42
+ALLOWED_THREAD_ID = None  # Ex: 42
+
 # ══════════════════════════════════════════════════════════
 
 # Configurar logging
@@ -383,6 +390,7 @@ def checar_permissao(update: "Update") -> bool:
     Bloqueia uso no privado (PV).
     O bot só pode ser usado dentro de grupos ou supergrupos.
     Se ALLOWED_GROUP_IDS estiver configurado, só permite o grupo VIP específico.
+    Se ALLOWED_THREAD_ID estiver configurado, só permite o tópico VIP específico.
     """
     chat = update.effective_chat
     user = update.effective_user
@@ -403,9 +411,24 @@ def checar_permissao(update: "Update") -> bool:
     # Se estiver em grupo/supergrupo:
     # Se configurou IDs específicos de grupo, valida se é um deles
     if ALLOWED_GROUP_IDS:
-        return chat_id in ALLOWED_GROUP_IDS
+        if chat_id not in ALLOWED_GROUP_IDS:
+            return False
 
-    # Se ALLOWED_GROUP_IDS estiver vazio, permite qualquer grupo, mas BLOQUEIA privado
+    # Verificar tópico (thread) permitido
+    if ALLOWED_THREAD_ID is not None:
+        # Mensagem normal: verifica update.message.message_thread_id
+        msg = update.message
+        if msg is not None:
+            thread_id = getattr(msg, "message_thread_id", None)
+            if thread_id != ALLOWED_THREAD_ID:
+                return False
+        # CallbackQuery: verifica a mensagem original do botão
+        elif update.callback_query is not None:
+            cb_msg = update.callback_query.message
+            thread_id = getattr(cb_msg, "message_thread_id", None) if cb_msg else None
+            if thread_id != ALLOWED_THREAD_ID:
+                return False
+
     return True
 
 
@@ -575,6 +598,28 @@ async def cmd_claro(update: "Update", context: "ContextTypes.DEFAULT_TYPE"):
         "     na tela da TV\n"
         "━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n"
         "💡 _Exemplo: 123456_",
+        parse_mode="Markdown"
+    )
+
+
+async def cmd_topico(update: "Update", context: "ContextTypes.DEFAULT_TYPE"):
+    """Comando /topico — mostra o ID do tópico atual (para o admin configurar ALLOWED_THREAD_ID)"""
+    user_id = update.effective_user.id if update.effective_user else 0
+    chat = update.effective_chat
+
+    if ADMIN_IDS and user_id not in ADMIN_IDS:
+        return  # ignora silenciosamente para não-admins
+
+    msg = update.message
+    thread_id = getattr(msg, "message_thread_id", None) if msg else None
+    chat_id = chat.id if chat else "?"
+
+    await update.message.reply_text(
+        f"🔧 *Informações deste tópico/chat:*\n\n"
+        f"📌 `chat_id` = `{chat_id}`\n"
+        f"📌 `message_thread_id` = `{thread_id}`\n\n"
+        f"💡 Para restringir o bot a este tópico, edite `telegram_bot.py`:\n"
+        f"`ALLOWED_THREAD_ID = {thread_id}`",
         parse_mode="Markdown"
     )
 
@@ -783,6 +828,7 @@ def main():
     app.add_handler(CommandHandler("sky",     cmd_sky))
     app.add_handler(CommandHandler("claro",   cmd_claro))
     app.add_handler(CommandHandler("status",  cmd_status))
+    app.add_handler(CommandHandler("topico",  cmd_topico))
     app.add_handler(CallbackQueryHandler(handle_botoes))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_mensagem))
 
