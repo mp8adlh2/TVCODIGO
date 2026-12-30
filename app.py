@@ -2362,10 +2362,10 @@ class AppRequestHandler(SimpleHTTPRequestHandler):
         self.send_header('X-Frame-Options', 'SAMEORIGIN')
         self.send_header('X-XSS-Protection', '1; mode=block')
         self.send_header('Referrer-Policy', 'strict-origin-when-cross-origin')
-        self.send_header('Content-Security-Policy', "default-src 'self' 'unsafe-inline' 'unsafe-eval' https://fonts.googleapis.com https://fonts.gstatic.com data:; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:;")
+        self.send_header('Content-Security-Policy', "default-src 'self' 'unsafe-inline' 'unsafe-eval' https://fonts.googleapis.com https://fonts.gstatic.com data:; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://tvcodigo-1.onrender.com http://localhost:5000 http://127.0.0.1:5000 https: http://localhost:* http://127.0.0.1:*;")
         self.send_header('Access-Control-Allow-Origin', '*')
-        self.send_header('Access-Control-Allow-Methods', 'GET, POST, OPTIONS')
-        self.send_header('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Auth-Token, X-Admin-Token, X-Admin-Pass, X-Requested-With')
+        self.send_header('Access-Control-Allow-Methods', 'GET, POST, OPTIONS, DELETE, PUT')
+        self.send_header('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Auth-Token, X-Admin-Token, X-Admin-Pass, X-Requested-With, Cache-Control, Pragma')
         self.send_header('Access-Control-Max-Age', '86400')
 
     def end_headers(self):
@@ -2953,15 +2953,6 @@ class AppRequestHandler(SimpleHTTPRequestHandler):
             except Exception:
                 pass
 
-    def do_OPTIONS(self):
-        """Tratamento de preflight CORS para navegação transparente entre portas, origens e localhost."""
-        self.send_response(200)
-        self.send_header('Access-Control-Allow-Origin', '*')
-        self.send_header('Access-Control-Allow-Methods', 'GET, POST, OPTIONS, DELETE, PUT')
-        self.send_header('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Admin-Token, X-Admin-Pass, X-Auth-Token, Cache-Control, Pragma')
-        self.send_header('Access-Control-Max-Age', '86400')
-        self.end_headers()
-
     def do_POST(self):
         try:
             raw_path = self.path.split('?')[0]
@@ -3053,12 +3044,6 @@ class AppRequestHandler(SimpleHTTPRequestHandler):
             self.send_response(status_code)
             self.send_header('Content-Type', 'application/json; charset=utf-8')
             self.send_header('Content-Length', str(len(body)))
-            self.send_header('Access-Control-Allow-Origin', '*')
-            self.send_header('Access-Control-Allow-Methods', 'GET, POST, OPTIONS, DELETE, PUT')
-            self.send_header('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Admin-Token, X-Admin-Pass, X-Auth-Token, Cache-Control, Pragma')
-            self.send_header('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0')
-            self.send_header('Pragma', 'no-cache')
-            self.send_header('Expires', '0')
             self.end_headers()
             self.wfile.write(body)
         except (ConnectionResetError, ConnectionAbortedError, BrokenPipeError):
