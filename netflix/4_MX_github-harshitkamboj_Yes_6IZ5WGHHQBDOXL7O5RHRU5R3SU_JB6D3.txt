@@ -1,0 +1,25 @@
+NETFLIX HIT :👇
+
+Country: MX
+Plan: Premium
+Next Billing: December 31, 2026
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: MXN 369
+Extra Member: Yes
+Profiles (5): syy, Nsrouuuu, bya, Lals, Rxn
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1801248999	dsca	true
+.netflix.com	TRUE	/	TRUE	1801248999	NetflixId	ct%3DBgjHlOvcAxLSAzOFh3XgN3Ugnxr9XTtKLwp2OwfLr6u-z6sEjXVLWsqoDuLqhjgM0v4AkZ9oXfdBHHT0QUxFyd4THVIelJ4iDKk4ir_fT8Ofw2Sx6nGUnbvEFlwPATbs3Gd5gSAYnR6zutx38I5nownxABk5PVBffdqQRumYp4qw8UWovYxvZWWLRpO2lE7OpbI8JJsi7KRrbWfU70Ahd2XhiTJbu4OzenoKR5Ev1qw7IYB-KiBtc62Bg1u09yWpwZfqN9HfYaNAd_I_nDNNSrRUT1R3nFlcLKSg2OyOcJpawmgz98lSlHpwuW_e8NTgarJn0WlID3o_t3BNWc8mvBPaAffY2XFAXT-dF2IJrN6kQJWj8nnlgbbQAXPpMLBdxqfy_iO4KuQBHM3of-epyWOggiB2nri-7MjeJ3O-wm3pDnY1JKy-Al-S-3T5MKiS-mOOeib_7TA7exjYe6mZpKxJxq7r2TVuTVgMhFSZmHCQM2nHjIosmJ_z0-6l7P5JEzFQU2k5KQ-0_5KSUZYDWKeXOn92-b-sDPmsPoxbJ--MBQ9qXUXh3bSzn6FNW_JglLRCdU5Hsid51SmsTrKHfDEL3kfPLYG9pgllkdYlDtX1FurnFPBU90j6puUYBiIOCgzAFKO4DX9_iD51krY.%26ch%3DAQEAEAABABQ73PvCmUv7pqsDOPMTJtQOiodoTvXw0vU.%26v%3D3%26pg%3D6IZ5WGHHQBDOXL7O5RHRU5R3SU
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	nfvdid	BQFmAAEBEBorOhpKC1xui8beFbibMstghYKrujnaMRXbPT8E59UCcuYZ-W0eTkYJYggWvUIog-SkzpSKIroPKzRJDMBsLSwYE3HncjksrfXslJoVSEuzScJJihWxKktaqd-WOYtYlu4kC1NQBpd4h5u1atvq9HrY
+.netflix.com	TRUE	/	FALSE	1801248999	OptanonAlertBoxClosed	2026-09-09T15:27:38.900Z
+.netflix.com	TRUE	/	FALSE	1801248999	OptanonConsent	isGpcEnabled=0&datestamp=Thu+Sep+24+2026+10%3A59%3A24+GMT-0600+(hora+est%C3%A1ndar+central)&version=202607.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=d8e99290-43f3-44a7-9798-c7338c7e2f19&interactionCount=2&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1788967659184&AwaitingReconsent=false&fclco=&lastConsentTs=1788967658&intType=3&geolocation=MX%3BCMX
+.netflix.com	TRUE	/	TRUE	1801248999	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSdsaHTUTT3afd82qSzPLN72m8st4gBnCc.%26dt%3D1790268110347

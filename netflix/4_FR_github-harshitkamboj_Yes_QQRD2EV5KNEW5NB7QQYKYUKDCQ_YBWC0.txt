@@ -1,0 +1,26 @@
+NETFLIX HIT :👇
+
+Country: FR
+Plan: Premium
+Next Billing: January 28, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: €21.99
+Extra Member: Yes
+Profiles (5): kvara57, Miroyzd, maman, Elina, Anak
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1807815746	OptanonAlertBoxClosed	2026-04-15T19:02:26.449Z
+.netflix.com	TRUE	/	FALSE	1817497689	nfvdid	BQFmAAEBELyXbylvzPUikwZHT7Ug58hg--d6SOnPCnnYnu0e1M79xJQM31hWZLjZ7FsMx2DyOQmMok0j8v7QrF3FcaM0JsnetbTUUDrpzdfytl4zxRMAac7Y-l3S7LLdGpXa_8h-GFqRCsrrEN0D6AXwOPNA8KVK
+.netflix.com	TRUE	/	TRUE	1832099328	nap	BginxOvcAxJJKJ-Wc_cr0V-spK3TXIKdNzUWff-ZvzhJgEHla8VfeQONW8-owALY2Z96ghF9xBXRE4ugDBYtIvvWck1Qa14We1IgPO65lPe4dhgGIg4KDDdhrJw8Ie2S-NfkWQ..
+.netflix.com	TRUE	/	TRUE	1829171877	NetflixId	ct%3DBgjHlOvcAxKDBNP4zszjXfsbVjCmfVNd5gDFca_4aCPPhXKnkt3ca5jFOxWMxJYZs9Qy7nZEYR-TTZxHPWqt7BsdnVA6AMNLEdZGO1xmw651qvJmSQA4YRYG7oIkt3oWZurQxOz02bVEqClJP8Y5zGCJxl0HKeWmy3eeteYA4eiSKp7P4Bu5O-oNBiYMk21RYRTZ_IZ_smc0noDbna_UVAFxqrEtZKOnqg7vPfUL4pStZIoHVHqTCqd3pzWoLgoBbH2KOZVRd_RuG1PI8mR_Qehdq0o_4a6zvbvj89b_oPjFKYTDPQj8MVST5MvG3QjqbJf5o5ul_YwXcPEFpt3GtrhaBcv7wLp48JHEMopsQtYKvUEsMmY7ab1ZV-8esKTr0ikzuZrwFzQt4GR8zKGzjAXGYYydWOBoNZMsPWqgcJjLhoKcll4lOLpKiCJBTM2o2kDsm5me_M_XycWmaWM_-HbdGmro3eZ-BZ6rPREHILck0jJsDXB3unXmtvW0AAfbL7rOJjcBwq6iSbFbMv4MiXOw80YOwG7xu9FNUsLsAA0h5TRxWYnvbBxn4ie9hcZXYQLLzCnFGS4_lMlsU5EzczB8crTX4Z9j4xzML1cNHFqaERj-m1Q4T9g23i8cpZNeSsU_k_5IY07z0G38cYZsD7XgQKU_nvaZadwDzf66n86INft6PyKgxiNdGVBTGAYiDgoMeauZGpttt6aB75xK%26ch%3DAQEAEAABABRxqt6YkTZN2DOBj-Tzxc18OxfCoWG6oRI.%26v%3D3%26pg%3DQQRD2EV5KNEW5NB7QQYKYUKDCQ
+.netflix.com	TRUE	/	FALSE	1829171880	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Dec+19+2026+00%3A18%3A00+GMT%2B0100+(heure+normale+d%E2%80%99Europe+centrale)&version=202610.1.0&isIABGlobal=false&hosts=&consentId=340c8b59-2e56-4c95-92ab-68a2ad1b8f23&interactionCount=4&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&browserGpcFlag=0&geolocation=FR%3BGES&isAnonUser=1&intType=3&prevHadToken=0&crTime=1776279748097&isDntEnabled=0
+.netflix.com	TRUE	/	TRUE	1829171877	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRyLLIMspoEguXnHef4u47dbaXoZpw0X40.%26dt%3D1797635876534
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	b9a251fb-45d3-4a98-a1db-eafb7753c83c
+.netflix.com	TRUE	/	FALSE	1805411880	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0

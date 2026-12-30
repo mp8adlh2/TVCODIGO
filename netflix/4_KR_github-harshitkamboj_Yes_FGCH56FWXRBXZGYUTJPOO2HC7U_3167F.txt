@@ -1,0 +1,24 @@
+NETFLIX HIT :👇
+
+Country: KR
+Plan: Premium
+Next Billing: January 7, 2027
+Payment: MOBILE_WALLET
+Quality: UHD
+Streams: 4
+Price: 17,000원
+Extra Member: Yes
+Profiles (3): 모아, 윤민, 윤성
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1822483621	nfvdid	BQFmAAEBEOK6ul9rq3zTthw70lrV6JZg9LbDNQV7GGsyef9iTXRFTUdjKUr9JurxQCaJel7ZJbkLWVmVOonZTizYZJ7rYdFfEb5ax7OG_MVO37XZgO_gSgryJQe1qQbuApbmD5OSznb-u1s4mywTNtoZHVi4M6KK
+.netflix.com	TRUE	/	FALSE	1827259912	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Nov+27+2026+05%3A11%3A52+GMT%2B0900+(%ED%95%9C%EA%B5%AD+%ED%91%9C%EC%A4%80%EC%8B%9C)&version=202609.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=df6ef87a-f50b-46fe-819e-2c956f1c2801&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1774083356949&AwaitingReconsent=false&prevHadToken=0&isDntEnabled=0
+.netflix.com	TRUE	/	FALSE	1803554363	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1803554363	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1803554363	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+.netflix.com	TRUE	/	TRUE	1827368953	NetflixId	ct%3DBgjHlOvcAxL5A9DEFNUrGygl8mPLAxKnghnU2DjRugABQKtRwYIup9wytmGOoF-qWXoPMmukhJMlK90lIA_QkVvCMbcFrmrj2Gf-8DeremoKWUWfdhc82xKVjgN8rn_Np6AWV8zJQmSK5m7ekIysy1ih6msRn67TBIvXznc8Gb38vnxYQI09ZVqh8bLR9w-pRFiUN_R8OVLsRqgCVK0ciqUZ3v3oNwmOyjix80NT2ltJLQ8U4S6fA5fMKzOlXtvqCCxZun1PZe-hbONqbzBN61zyTrivO8H7dobCh-S-wRMW1K_Nlt0gUmwgU720d3st7eGh4JB5ghSY95cuHwXqLvpaUM145Csa-6aQkvGS8rsjsNRUD7q2TpV-EnIj2PUO1jaW-Pa7ThYRXPyJKSZ1KwEKWIKKppn4lCRCjg8UecothLtrR6a-dQrTow14hH2Xfjpdjcn9rRC7_FudZJzaI-Hi3PnZteyiQ8wXo3k-SleAsotaaxhYVbJyB87MQ37jlaS0LpzmcMRO5dbitzzj_iqjSj61GzvTWButNioqMontPyu3iBPR7hZnp6jFRhsQmFOk3YnfvcQSSq6Br_vDbNbUmqBDzqz4Mfgzmqppuk3n_aLRZH1hQ07n677_W82f6EwEPdgTJHt6X2O_SXALTlXTBfPDa6vFG022Q9f6iwZuggQYBiIOCgyVPDZD2vpZ0Dw6Gb4.%26ch%3DAQEAEAABABRLh6dExVPGMetm_0_SDv5JnW8KHr-0miA.%26v%3D3%26pg%3DFGCH56FWXRBXZGYUTJPOO2HC7U
+.netflix.com	TRUE	/	TRUE	1827368953	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRr4h81ragS6Mjo9yg6cZNIY8R2iJz6_2A.%26dt%3D1795832955377

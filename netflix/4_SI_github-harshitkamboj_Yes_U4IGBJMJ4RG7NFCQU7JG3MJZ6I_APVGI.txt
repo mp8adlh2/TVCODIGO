@@ -1,0 +1,26 @@
+NETFLIX HIT :👇
+
+Country: SI
+Plan: Premium
+Next Billing: January 23, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: €10.99
+Extra Member: Yes
+Profiles (5): Beno, KooC, dfgdf, Kng, sdsdsd
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1826644108	OptanonAlertBoxClosed	2026-11-19T17:08:28.680Z
+.netflix.com	TRUE	/	FALSE	1826644123	nfvdid	BQFmAAEBEDzVsDdztxjRE7TFisuM9mRgvuAwQLZTAcGiTJjMAMHdc46OfhU5VPLea23jp9tCTIStliUNWLaVV4ZIxHSbaHkouJnfz6OGXXDoi0SHGWOzmcAiRPZ5pK7cZMy31fVbO1ow7vj08xFooANJ6aDIzH0p
+.netflix.com	TRUE	/	TRUE	1828532138	NetflixId	ct%3DBgjHlOvcAxKJBMzPcBg90YjfC4AoRvjPJZCxyevOwvdWSlVru0vohr-iDHWRsHYp9cTkW-4Hwa1Z2R-YxRbWFuDTTSnq_2Y5tkoml2Sq0mAnZ4BfwUc7L5UfQAY8kJLL8ttUN4gDCx_-Kb953d53LQxbO4_6PiOLQLr0o4lwYm5hGHjA6Fbii8jNeEAq3gZr1ozFLXDbkszjPx3Q_OWL2nt-BDUu7xMeeMG-FC6vHnQXiHa0SICPD2jx3SqpVNWJcXDFsnJ5D7gUR_7u5W9ah6oBNOWbpW6OGGgnZGFMGVWAjOofyGu5nC3QMBicCOB9Akm_u9ouQR17tgRB7p_Pd_xwMRzRY334QXkEes37RTzZm4TKwG4tTzci-XnWfnQQnUq7J-Yg3h-DfSX6M1WCPC4iWkTks5VC0L8ES0Xbkp3xdNSyAUgtq5OPdtCDRdMVVzYakCtLshRZq1777Y3NBPiQcANqwJrJxQXT5t3kqqBT6n2_XesBapaul5o1PSd44RMKNjErHvNlaQbOoWFw0Kwx07k0FjX4L9TvfXe2uhRQyxTLC1udPOxLPNOJel4GMshWdDXcvHiO5IsH1-wo2DVZrEXvTQhnUdIlKjtOCnLosCHY49B_c3zaWgnV9kbVBrtguWjEf_L3yyaiZULInght-Ck5P2I53I2CzND7zfSy9nj5LrEPapZYZjUwVLIPv7l-GAYiDgoMPzqSl4Dj6wqoVdc9%26ch%3DAQEAEAABABR0HA9W9bYg8MpcFoS3Ty47IXUY_OcV_Jo.%26v%3D3%26pg%3DU4IGBJMJ4RG7NFCQU7JG3MJZ6I
+.netflix.com	TRUE	/	TRUE	1828532138	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRo8CLybakt3h5Dpmj1n9HWiqbksDxizN8.%26dt%3D1796996138240
+.netflix.com	TRUE	/	FALSE	1828532143	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Dec+11+2026+14%3A35%3A43+GMT%2B0100+(Srednjeevropski+standardni+%C4%8Das)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=77c7ff80-9581-475e-aea7-557cb7e187b7&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A0%2CC0004%3A0&fclco=&lastConsentTs=1795108108&intType=3&crTime=1795108109067&geolocation=SI%3B003&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	9866f7c1-354c-4191-b831-f49165d337b5
+.netflix.com	TRUE	/	FALSE	1804772143	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804772143	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0

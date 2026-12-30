@@ -1,0 +1,25 @@
+NETFLIX HIT :👇
+
+Country: MV
+Plan: Premium
+Next Billing: January 9, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: US$ 17,99
+Extra Member: Yes
+Profiles (5): Bob, mazouto, Resku, Bere, Albertvill
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1818674086	nfvdid	BQFmAAEBEL96kCZ4vZC9WPrJOTpecQtgvyxkaoU7xzWynaIXdVbiUiU0ZMX35LL9tZYZbtBJtEpkOnQTmwRLz3ZxlMDO2daSr3wrfjk-wYE_SC4CSmlNJ__9aKVkfXnlS1vZR5TewUpP-6jUxGzP1vN8I6bgVviG
+.netflix.com	TRUE	/	FALSE	1828601253	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Dec+12+2026+13%3A47%3A33+GMT%2B0500+(Maldives+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=fd861d84-7ff3-494f-b6ba-6960719587f9&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1787138076843&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1828601256	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABR1gZ_cSGavZqHOwQQwt1cxYtcKTtWO8uI.%26dt%3D1797065256608
+.netflix.com	TRUE	/	TRUE	1828601256	NetflixId	ct%3DBgjHlOvcAxK4A72hB9mnVfWt-inxfdoenUWX4ca5mWS5Bb4c-cLZ9NRIHrWafAuu2M18KGQIiYzCIjpkuf8p6_Bc2Y0S0jRQpZ0y9qDUg69gWykQFRm5sbS1E9xdn8TlGFWjtBnrueEqh-QJeKB40Y1nwOXMP0Vk25pLhLAoG43xgeu_E8ZsneLLWG-qdl0mzS118hAwKTAw-t6bIJnfhj67vlIKVyMRD_Dmgjg005Blk230kLmCFC9XY5Tt2ys6Q7--gdS5GB9mkFY2EfXrvSTr4eLGTZgHx0W3B7XujV_Kz-pjNV1YP6a7WcvNhV2V0aaJKQRQ8tmyGT7F7lUjEQo9pho1m98MVNY05wdOz0RGQppi17svIX2rm9-oFc2LcfX7rvpDIjt40EpfNPNiE5dXUwUWGm4fYMxL9JRyuDEkPLlvLdg67lKL4c9H3u4kSeHuQQ2Qm5lSlUI3uKKWXzao_Lg7pz5BmPgQASjckjjyZeA-1mQdf4_wYDNX0aNue1ZgRXJ7o4cTY_Qo7PUFa81UqTPgbuE45k8rNMwSeUw3kOgpB0Xb71mzib-Olsmyo1fgTiqyDTh5eNlxHG2hMTLfGAYiDgoMgzsJpyoz-LlD_00o%26ch%3DAQEAEAABABS7ysQh4knosn_xurJlRDVI8F1e8cNPqAk.%26v%3D3%26pg%3D3CEQDEPETJDD7KZ5CZAOG2FP7Y
+.netflix.com	TRUE	/	TRUE	1800211169	gsid	7e90ddbf-eee7-49e4-b530-50d30b361364
+.netflix.com	TRUE	/	FALSE	1804841251	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804841251	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1800211169	profilesNewSession	0

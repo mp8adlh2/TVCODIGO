@@ -1,0 +1,24 @@
+NETFLIX HIT :👇
+
+Country: GH
+Plan: Premium
+Next Billing: January 6, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: US$9.99
+Extra Member: Yes
+Profiles (5): Rusalka, DRS, Godfather, Siddiqui, Kids
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1823934741	nfvdid	BQFmAAEBEDDeKQ40z28jVup0PR5BgkhgAHPnQSPvC1VlvRV73dDyP8GYmeC3SH_qAwUVc8G-QNURQF_3O-WCsDYA1Dr3MzTi07iQZgCcuuE2rdJ52VG17Y8dB9UvBH2sBXIlcy8qMFjJ_kwQDIeQ-mZvpyDfWqLP
+.netflix.com	TRUE	/	FALSE	1826421051	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Nov+17+2026+03%3A10%3A51+GMT%2B0000+(Coordinated+Universal+Time)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=49534313-e637-4e33-95c3-881e133ce640&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1792398616661&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1829175779	NetflixId	ct%3DBgjHlOvcAxKHBGt-qZ2OiXKNTn5CZsr60irrXZvaT_Z2mb_b4rd9ibjMcit2Lo2TqdjYFnr4WmGYm7WAaCUF1tlAkWL59J_nuyTkZ73tXZOjYi94ilcOevl2BCW719l1HHO6qlgU0GjeZxoW31fsejsWaIeDEU3nEdrsGUW1Y4q-D8W62PpIIh8tXnxihwerIkAawI813RIIUPMYXtqYHBnI5PU7b9Zc7Ku7cxHlsPSzV2Y2eg8raCfobEfUhisahkxzVnWGgLlI0650q_2rc3gg1dvDMB7yLuR8_z8vXE7eu7Sa_h0AvEjgjdjBgbfD-GHy_tTUowB-0L2TGhmRemptxvXCFoJ5fPmm1L4P4Ex3EtsKCvzFrZwOc4ba1vEGQbHEMKEL1Xv6TOltpWQZwlQyj7ee1pKioC3MnaEocsXP959ezeIRrhjuRRCq7kz8WtfZbDvubVYDSLlvyTxIIK9ASyDqt73TV8Ia-a5Mu7KoPGdmTMbAC7SUU4P5iKoGNnX6qIJlEQufgrAaY4Oj0Cf2atxyfojPX_29Ab46u5C3vXxkRLHvlQmWGGoWMi_dBTlwnzZ33iY5fbQoPmV-7CpTL85Y_u2DrcTrh6lrhPdRcabYLlfqGcjd57h6LA14SKgtz3c0S8nmxoMM-FkDpdPu3RPBprubuNaws6yiUB5OhFFrQclNtJXabuHjQZbgYxgGIg4KDGmaZAeX13q1P4fvNg..%26ch%3DAQEAEAABABSRJZiaW50tOK4rMZmuNnD8RGuIpib9IYg.%26v%3D3%26pg%3DMLMTAEKZPFGWHML3FK7KO4LQLU
+.netflix.com	TRUE	/	TRUE	1829175779	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQCxhMpu3DcfAHMaL4m_JCUvN8f5wDvyjg.%26dt%3D1797639629011
+.netflix.com	TRUE	/	TRUE	1801249011	gsid	d9ea24cb-b866-42f9-925e-d79a40ac9265
+.netflix.com	TRUE	/	FALSE	1805415779	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805415779	netflix-sans-normal-3-loaded	true

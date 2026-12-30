@@ -307,3 +307,8 @@
   Servicos: sky
   Validade: 16/10/2026 às 22:43
 --------------------------------------------------------------------------------
+- SENHA: STREAM#STREAMING@4984$BLINDADO*82!2026
+  Nome: Cliente (Netflix + HBO Max + Sky+ + Claro TV+)
+  Servicos: netflix, hbo, sky
+  Validade: Permanente (Sem Expiracao)
+--------------------------------------------------------------------------------

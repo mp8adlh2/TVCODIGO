@@ -1,0 +1,22 @@
+NETFLIX HIT :👇
+
+Country: BR
+Plan: Premium
+Next Billing: UNKNOWN
+Payment: MERCADO_LIBRE_B_BILLED
+Quality: UHD
+Streams: 4
+Price: N/A
+Extra Member: Yes
+Profiles (5): Génesis DB, Richard Sophiatti, P3, P4, Empereur
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1801508377	nfvdid	BQFmAAEBEGc2LT6O0mBasP2JUBA_Khlgd1MffABAshTYminXBifPIQ58p_ZHYHSszqT-YWgQU_rZbHNYSAUfgyg142TUm5ZNcRmJWq5LGGuCZAbilbHJTZGrv1FtipJp_7h0rmP2kTT51uikoBIgv3RajvpLOmjN
+.netflix.com	TRUE	/	FALSE	1810092428	OptanonAlertBoxClosed	2026-05-12T03:27:08.271Z
+.netflix.com	TRUE	/	TRUE	1815872862	NetflixId	ct%3DBgjHlOvcAxKPBDaZPOF-C8wxoBU2UOTlAyKq-YGHCDhZQB4vJWcxXOp6rn5kJgNdeudgE-5qwoOr2hqMPiGR-aAj6j7z1fy_xqETuCdFHr7vJ_r5VuomdVa3hLqm7glsfYZKSZFfmF0bzMsg99mVl1kEL_UWBLDxucD3f6-HppcrpmZLCUvqbUfv3h4yBEh5oBVHNOnUTwzh7OYDWT-LVo4hy0UziSXEHqEeScL9aRnHf6IwwolRYawz0mRc7XM50yAMZJ7g2MMkvEMREW5lewUlVwq-vM6lXac_B_d4_ulRRcukZI5QL-9dokvXc-JbSUmZXMuUQQl7-dPrta_cPUiq1ml-ZsVBUQqBMxpwIVVSahiDnSC2rX_sgfHyLngmgWw859B8cuvO-ZfurusBYnuCIrQ_EaZ0xRyk5pSOk9SSo7L0Awv74zkkrZTQwr1gvToj7HMx8_NTUq2xvWLOfptT0MhCMScYl8bH9THxoNKdDbXJr18I8512Dk6-OWiV4YzGdN5vFirjWcPwscnVaQxRNVSVJ3sYU6UCpMktocZuz1QO9oaU3XxYuCzqpkKD8kI9-6ESEo90nQgIPH1OEQ-cz7ckZMkelu3I7Yqu2dvNEVF_nc0RzF1JNr03Rua_ou3K_SseuYRWwQ8z3xyKIUglFiKSEEtj6BxMGPr9YG3dDV8SxlWaLXVlZPmk62B5IJY8_oD3GxhnGAYiDgoMd1wv9hrejp7w8l11%26ch%3DAQEAEAABABRCp-_LoaYQEvHcFfLCDRJP2ubfuUnT4WI.%26v%3D3%26pg%3DMKW2AHNK7ZDRTEIXY5GV4TFV64
+.netflix.com	TRUE	/	TRUE	1815872862	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSxGz6D56ZSjXEjVHWEgl2sHVA9TxevwLU.%26dt%3D1784336862045
+.netflix.com	TRUE	/	FALSE	1815878414	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Jul+17+2026+23%3A40%3A14+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202604.2.0&isIABGlobal=false&hosts=&consentId=2c5612d0-9efc-4f12-87f5-139eb30196b2&interactionCount=4&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&browserGpcFlag=0&geolocation=BR%3BRS&isAnonUser=1&intType=3&isDntEnabled=0&prevHadToken=0&crTime=1778556429000

@@ -1,0 +1,24 @@
+NETFLIX HIT :👇
+
+Country: TR
+Plan: Premium
+Next Billing: January 14, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: 499,99 TL
+Extra Member: Yes
+Profiles (5): あ, Rachid, trz, hyy, Voldemort
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1817126249	OptanonAlertBoxClosed	2026-08-01T13:17:29.563Z
+.netflix.com	TRUE	/	FALSE	1817126310	nfvdid	BQFmAAEBEKyxz9oCLniE9DUaa86Hej5gPkIxXUn3uAHg41Z_1FVeJPyOn9BGhGeRMAYGkgdwubdiootaNFA5KPVJ3AAxpWW_j3ct0E9AaMVb1_XlGIloGlvdDJ_WkcP6ITzyJI_D-pYc090MxLrg8P7kpW2qgPyj
+.netflix.com	TRUE	/	FALSE	1819406463	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Aug+28+2026+01:41:03+GMT+0300+(Türkiye+Standart+Saati)&version=202607.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=0fb38386-68a4-4764-b8a7-f7321ff66733&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&fclco=&intType=1&crTime=1785590250221&geolocation=TR;80&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1819406459	SecureNetflixId	v=3&mac=AQEAEQABABTAjldi78zgXOPbdsAw-nWJ_DhAWWNT6RU.&dt=1787870459508
+.netflix.com	TRUE	/	FALSE	1798867590	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1798867590	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	TRUE	1819406459	NetflixId	ct=BgjHlOvcAxLyA_xUcAjIj8EkFbtGvY4bEDzGhcH73IHr-lNcLJ_AOZq3h6pSwMGafk3ZbqhrI4hU4U38nEIl4BdxFg0aZi6kJOzvGdEdgLAuRZdrVn_yL0JcD02GhAh3TC4uKF99NfcSy08OlMeOHJFyFX5QtuiMuN_58xYcOhWdlOGD2it0xFICNzlopzRV1K04GLBE0SJow6u5rVibKvtwUrHSLCEKhYluiJTMgPhuQF4ZXENW_4IBUItAifw5Oad3G7f3erNyiUrIYKuFnqtw3m-WFK9Fr_kmxP0GAuQLIC3YJA6DRi2TzqCgiRMngyL1BuER4XhwYN8TREYIHaZJy5FDewiCFocE2zPmKpfaajU96mYN7eittXX9UdGwE0mSZQGCLkjgnGpDQnflOvIL9w2mxtNArIvuzWaC_D4YvcDcaEx2y0FO4TaEmJEPHI61e4k0TfR8PigSyGsYajJk9U4BXz9IdvTn7uwCYH31Z4yYmXIDXkG4ND24IxfZFEUEvKAjeirvEgYMGTR2odyUtH-uA34ctU8J4UFwxk_-iazxdMnWU3GQY6TwYL9vX_ZgZHzUFZqYuwXwMLJco8KvdHDEKVwuOaYZBOhS5cjm0sv5ppvSD1nWp_zhWyJ9WcRdSfvcU6yhZhFcIyAkXlxSRptLj-cqzA8SYBgGIg4KDG4lMmLr_Gxu2fCPtw..&ch=AQEAEAABABQziNKLljySi1nxSuoboLRjU4c6fTVgqbw.&v=3&pg=HJB7P5JYCJAM5JRCD3S43ZFOCY

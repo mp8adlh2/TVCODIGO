@@ -1,0 +1,30 @@
+NETFLIX HIT :👇
+
+Country: BR
+Plan: Premium
+Next Billing: January 4, 2027
+Payment: DC
+Quality: UHD
+Streams: 4
+Price: R$71,90
+Extra Member: Yes
+Profiles (5): Mayara, Junior, GH, Happy you, JZ
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1828054718	dsca	customer
+.netflix.com	TRUE	/	FALSE	1801248999	flwssn	7adaed46-7294-4173-9ce4-12dd49d2f409
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	b3799781-eb57-4b51-87e6-0f5bd97cb9dd
+.netflix.com	TRUE	/	TRUE	1828054718	nap	BgjMwevcAxJJDuEX5RTGmQjxYt2PZ3V3J7gpyBCY7uQowKdiFou4nbCafOGddE5ufBBB4bxQgQxwc7pgMOWRxf19PJ7Zgq-IR8DFa-jS0vSUOxgGIg4KDLqrd6JprebG4wcN0w..
+.netflix.com	TRUE	/	TRUE	1825030721	NetflixId	ct%3DBgjHlOvcAxKCBOBlnrJ5cvtfWSkfc7zBlcY2RMsDG-xaocTMSY5hru70Qb9gngLLf-37SjCYpn48uR_0R2Yn17PlJ_v0RZTKOr4hXtzCH-T91xfn7-st5rmp4KzRcQ2BIRbOpZcp63ojLxJSYW0-m9bN6zvru4bpP7peGdWN9QXyFNlJZxgzVgp7F0-wVnjgrJjwHM2BXKGS6ZDCQduNJ0ddHHEyHBQyMXP-uaIu3l6R4YNGDEGm084VZmpI4A7CVZAcx3obWnrN-Kdj4voaZSNm15WeGp_O-4LfjvRNt6kVGbsLZBbMhpCfjRmgw1uCOIZvDxVEyBBxk0DFY8r9f3rOjdLe_mfUTbaDRFvJoXCPhRuN62QLKe7XsyHALprihp-Ey9rCDCOOqfOwi4D9l4ARZfs5kHvzakmCgKReWNP2ndBz_81DOSTQXC2yGbcf8UEBP1mb6WqClMulsZkL5YEugMwzU2mAp1IvvViVJiqB4E33pGNkKKKzG8Hxg1mPYqNqVNHLX8RZmY-8x5CAgbaP2v8BIHd7e043EILeDHtaN48CoJOXXMbvYqwPubqobzi4k2h4M0KX-gKdVCYyEa7UJfGyAhhE2tVcZ37WwOhD1Itp_zz9mz-U2ztF6QsXwblXs0bz2WXCgxhHUR1uPN9p-mrJZXRRWYs8xUULF1189js_UbRVSkrUdzcYBiIOCgyXTO1ONfouWTIM6BQ.%26ch%3DAQEAEAABABTCCtubZCNcNv9e9T_AJ_mgEn9FWzU_V5k.%26v%3D3%26pg%3D2PDOVTUTHRHNVAEO4Z5GDPU7FQ
+.netflix.com	TRUE	/	FALSE	1801270720	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801270720	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805039567	nfvdid	BQFmAAEBEI1XMDFeZDoTnjjh86ayrcpg8HkRzzdTOdFNMnEQ0fdhpzhXSlZpBbvNu1ys4s9p7dIw-C11iWMFsPQePm3z--4PH4sV36ycmh2xiJcfxS5vYzQMNBOqfyUnHYCwF2g1ksEiusv9Oi47IsWyFy1NeCI5
+.netflix.com	TRUE	/	FALSE	1805039564	OptanonAlertBoxClosed	2026-03-14T15:52:44.942Z
+.netflix.com	TRUE	/	FALSE	1825030721	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Oct+31+2026+21%3A58%3A41+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202609.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=176235a6-c6f2-47a7-ba26-4aab786e334c&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&intType=3&crTime=1773503565549&geolocation=BR%3BSP&AwaitingReconsent=false&prevHadToken=0&isDntEnabled=0
+.netflix.com	TRUE	/	FALSE	1801270720	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0
+.netflix.com	TRUE	/	TRUE	1825030721	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABS6ERj-Qp-2jnk0TmhBToujwWuLnsmHd4A.%26dt%3D1793494721019

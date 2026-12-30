@@ -1,0 +1,26 @@
+NETFLIX HIT :👇
+
+Country: AO
+Plan: Premium
+Next Billing: January 30, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: USD 9,99
+Extra Member: Yes
+Profiles (5): Casa, Ana Lemos, Davi,, Rlemos, pet
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1801251654	gsid	d05e57dc-a54d-4143-9a58-33ffb51e7f1d
+.netflix.com	TRUE	/	FALSE	1829215576	nfvdid	BQFmAAEBEA8jtaLQyWR9CMcg-Cgg-5xgiThQ5q1V4H3DnVVcq6UCvzYF4dTX5IcKZaNgB0Tk4Jf2vqsGzRRskrn8ZC3v7urJR26h5CDR3QTnhCXCL8Gpuz9w_qNyxCEFMzR1MCWZyokeHQ7oJjX6OxmW2TeQqhzH
+.netflix.com	TRUE	/	TRUE	1829215582	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKaA419BMM8kLE0ZeP3B2pB90EcfdF2mMtHG1j_hRyxRQRqaJLdaOMTZW9DGJ-6Sf1XVFyOyM1OMJg-Xv-Gybk4m8iamvVBg25U2puu_Q2VagPp283_jgnRH8HklwYk3XOh2Fd5vsD9PBM2xfLA7ggNw6I33mHsrpiGUkI8hGKqQSMe2rPyLCEPjBQOrRfj3P1wnkZSLHVDeKFv18OHI_OOzSppAGob5RK7C1s90ZMN1twCyrsgRNx7hpRi0NNdBiNUiLO1tzFgg4xTq4crnduXSNtnbuQWHPcDmuzNQ0CK4cWDE8TADTw5qxVr1Fk52A5FuaZaOrw9o2Lqqx33uZH6tr-FOtta_h5iM8avkSH2gjMUOGX5q7zB0XEC7kkTGWBJD4osRO0KaBtNSOUK0vzSL79mnujy7ZduS_js3eMnnZah8iySoe-LPtXkmyMxLrNrVfzBYg4BpocIpYppFSk7uDgmp3q-945CoI4TQm5pScSPo7LFjnBe2HlcRUnK_qXxrgiZg13Xid7F1hZCciGcJb7izpFc2JfiB1tGGAYiDgoMhaEh3t37y1A9qYWG%26pg%3D4AQ72ZINGJBT3CTYYDBCFSJTMY%26ch%3DAQEAEAABABTUzxa6CPXaCiTaVozrWrMzsxSL74yC4Aw.
+.netflix.com	TRUE	/	FALSE	1829215585	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Dec+19+2026+12%3A26%3A25+GMT%2B0100+(Hora+da+%C3%81frica+Ocidental)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=bacfa6a6-77eb-4f5b-95cd-2843834c8e6d&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1795388952742&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1829215582	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSLuPHqTR85KVCmYNXLdT0FX0Hfc0UFtFU.%26dt%3D1797679581766
+.netflix.com	TRUE	/	FALSE	1805455584	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805455584	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805455584	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	FALSE	1801251654	profilesNewSession	0

@@ -1,0 +1,29 @@
+NETFLIX HIT :👇
+
+Country: BR
+Plan: Premium
+Next Billing: January 3, 2027
+Payment: DC
+Quality: UHD
+Streams: 4
+Price: R$71.90
+Extra Member: Yes
+Profiles (5): Rabundeski, Headtrick hs pescoso, Sah, EDWARD, Infantil
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1817530176	OptanonAlertBoxClosed	2026-08-06T05:29:36.641Z
+.netflix.com	TRUE	/	FALSE	1818080748	nfvdid	BQFmAAEBEP6jKRhWANjjLRn-61uoCG9gkhFj79XsiKG8nqjBj_EaBXD40nj7B6oljwjSAP0nmCW7UOttzkwTFe2dmSQVpOKGfU1a8qAMwcTuqYPMx6mgce3IwG7sinvA4yn92zn4n0NzfThxvPpq_daULau_3OHa
+.netflix.com	TRUE	/	FALSE	1831163618	dsca	customer
+.netflix.com	TRUE	/	TRUE	1832177691	nap	BginxOvcAxJJNE1H5K6QTQUn4To9AU_jRUumCAZmL6MBGIfGm8r1TnP6Fbrt8e7eH0aa7EjYykl3aXxJExE-DaXnlwKn9NSEtMrZB8xlcvTsmRgGIg4KDIPfg05T_vh8QFhczw..
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	dc5c93ee-e192-4e0f-9bba-8a0808cd3f18
+.netflix.com	TRUE	/	TRUE	1829173924	NetflixId	ct%3DBgjHlOvcAxKABOUTEAqvnkERotqLFbH2ysZblvhmhbmlWifYCER5sFHL9W4q0bhP-AENKlWV8hL9ZqTcP1kmCv6qkXv7qIOnRydYbMe4vyEWtxZCtwRWlj4bTQu6mVHG6lEtvKGWsGCMGmoZCZ7Wvt_NxDr-ZVSwjq9Kvi9rioA708XzRRscdswHISuYIx5agXWHtVg39Gida8wfmsy6CMumC9wndesaQyq1_23ap_dXIUs2_k9KdRbelGKza5O0ai6qB00WJPNmvbT2L-faYppXDFCqL4LtXpE0WX-gRU_cEOEtk3sDhaB64TB7cNkuaeUDwHFDvl7FgPxJiKmsdzXGWWbrfnkm5BJMAmSzmb0IZJA-YBYZRJr_cx8_aaFeZc3AgiGeyrfs0waqQzkISgqfzktLgXArUpZxJQyOkFZZaHSbsrrqiNiVAVy80v3iOLcxw8AtwM1gJjzsGCSlpvbhaBO7PsmD1LE6hmuIOHuX9-bzw023aNiDgpc3mhIBfryxHXSKiyMGeiR2zYjFhAbMvCFafn74ZOj4zfSuzg888ve3jTsE_-wk1ZmBBoopk3FBnixEOO0LnYaFDs2rVM4Xp6Wufapwcyj6Pa74s7J85px_Rd01QEsAdbRw1FeYpbu9cc6mBoU2Psz1c1r7xzS8WVaOBleG_ZzZS8sDA0FgmIvu6kcdIpCQGAYiDgoMf5o70JiSyDU0bLlc%26ch%3DAQEAEAABABQ-x1D016SiKPFHQze2b6iieD9l6cmHU7Q.%26v%3D3%26pg%3DZMTC4LFTMZBHTKFX4ROFZEGHTE
+.netflix.com	TRUE	/	TRUE	1829173924	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTf0R4b80yOz8DbcT3Tf5JwcciSp3QS1FQ.%26dt%3D1797637924826
+.netflix.com	TRUE	/	FALSE	1829173963	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Dec+18+2026+20%3A52%3A43+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=d8bc96ca-9209-4585-8b00-273820f626ab&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&fclco=&intType=3&crTime=1785994178701&geolocation=UY%3BMO&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1805417664	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805417664	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805417664	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0

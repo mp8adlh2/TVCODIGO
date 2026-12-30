@@ -1,0 +1,21 @@
+NETFLIX HIT :👇
+
+Country: MX
+Plan: Premium
+Next Billing: UNKNOWN
+Payment: IZZI_BILLED
+Quality: UHD
+Streams: 4
+Price: N/A
+Extra Member: Yes
+Profiles (5): Chimelis, Luz, Mrs. Harris, Minga, ะะ
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1801248999	NetflixId	ct%3DBQAOAAEBEJ15gJdCc5kzE4SFRRLCzXyCYHUvdycYcM5yYQIwFvyFAQ_2bf57_eKgcPhOB0x3DZzAuNdTU73RLNMtVun4zvBGixcdZ6rNP2T_lnajdTAJYbUhqkpLMapelKaEPT04HTr0TDq-xlK0fmtQCx80rbvndFd_3I3h7OXzsrM-td-GF9Ko9Xh1F5VSrTnCFqmv_hKooYc4QmXlWPOCfaPjt--4_btdjEnSIzsz4C9bgBwFcXMdYE6h5d9OX5FTTaovrp7iJ-MGa9x4HauQ4k6PgzGkaamIrDYZGmrZ22WITPXeT29B3b2T_wI3SLJbQAKeq0ywYLdqv_8CIcenPOCWNEuLHsiLsDYQrKr1pikzE8HX-RBnq9HWqz4HXitP6qTguy3tnhVcoZk0uG1tZma4CpMW2lTiahZ72IXuQ8PM1vw3XwjPRgovnhMDo3il_5aVsZPmKNtGK1KO4Ayt0kleg-DIaSUw_Awc636Q9bzMYkhLNSK7rPcK6-0667KpWf28pZEHYx0lF0gHAw4m13C3suoFyacjs3kqbsu7i_p5JEaZbpGcjd_dPb4vlN7iD1PrDwIN6yVF4_rctD-3fExx_bitYCApjAojSuZX8WLhH85QQCmwubwOVzQantZx9ch1YQ1owqXQkXXizPAf8T5Z473-ENXiAupt0kdG14TZJs4RQqIwBbHlrsBBUxW8fz015fVSHpK-SNX4mM2eZh0zQMd_ENSYEjKux83cf_AAp_qRMeeZpB1kQbqlz3H1ikieAxzCn9m9I6aTBxzTgxR5C-BQewHPyh_Q9ehN10baGaHsOPZMZwVjzU64amu6ZJU15pnI%26bt%3Ddbl%26ch%3DAQEAEAABABTPgBOKGpeHsIKuF1cZQYSdDT_BGawztJw.%26v%3D2%26mac%3DAQEAEAABABQyZDBy58CYILUJY-h40OmNnOVMaO9_qPk.
+.netflix.com	TRUE	/	FALSE	1801248999	nfvdid	BQFmAAEBEOn2h73MxDDUDRCGxwfUlhdgkc5cQr8Ul-NP2QAlRudmo-Dgit4_0o4TxqFXXqs0o1-c5NrrY7ILs3YnExUa30ltAN_i2EF0OVezFngukdvOj8c_Bk4Xd0lMb846f9-YyWqWg4CJBpamWUBYfS3bUupx
+.netflix.com	TRUE	/	FALSE	1801248999	OptanonConsent	isIABGlobal=false&datestamp=Tue+Aug+08+2023+14%3A22%3A20+GMT-0600+(hora+est%C3%A1ndar+central)&version=202301.1.0&consentId=2ab6877b-1a37-4291-85e3-79312cee103b&interactionCount=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&hosts=&AwaitingReconsent=false&geolocation=MX%3BOAX&isGpcEnabled=0
+.netflix.com	TRUE	/	TRUE	1801248999	SecureNetflixId	v%3D2%26mac%3DAQEAEQABABRuYJu1K-vuPIcwKVV62CgwqHquIyv3Alo.%26dt%3D1693515750260

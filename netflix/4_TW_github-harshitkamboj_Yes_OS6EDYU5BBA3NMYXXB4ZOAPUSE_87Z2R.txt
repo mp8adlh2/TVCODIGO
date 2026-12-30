@@ -1,0 +1,25 @@
+NETFLIX HIT :👇
+
+Country: TW
+Plan: Premium
+Next Billing: January 26, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: TWD 460
+Extra Member: Yes
+Profiles (5): darkles, darkles01, Warning⛔️, Him not, Ying
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1827110788	dsca	true
+.netflix.com	TRUE	/	TRUE	1826751503	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKfA3_m3VbeVp7PJhdqATQ6J34s5xlYfSQ43gvdDQHtL9OqWhjx3rSKG21q9is26fgxLruNfVOaawOzBPqO6V8EysHGHaGtrmJQGLYymT7AXcWIWSQ-DPss6hH97ek6m58YY9giqnWEc9yUBGO9Cro17OSWzDqlK_w7fNfoxM_C0DVJatKFsBTDqzk0AG9r7BGvWyeL3MFcdUyIfqS5goRyNx4RxtF7i1eyphjIwQiGYor_z0gywRgHGc9Xf5QF-NpgPHcVAh5Xe3A2SfODMR7dAZHKhDwhCl-WyKXenE16FruYplHpaK22I0EYwOJZlKoQ01tFjhAd1IQ1lgws4N09o00akbxJAH7de5grUqVpq8htqtjfnPWFScWKd-k0CKs5omDaJkbrqvvmGY32pznc1BIi5wTEC8ZAMZjqxCXWNV-SOIYyshHhJUij6hkSnuMbzhsmX4hrUakN0c4Aprs0cmb_89PDTVlMvykT8cCYjjQpPJ8MUc55SKDvfzukP516uuNW0boWBqJWLeW_leMYGzLrMFPviBhS2YDRSwH9lx4YBiIOCgwpctdV6Nfe62WCrpY.%26pg%3DOS6EDYU5BBA3NMYXXB4ZOAPUSE%26ch%3DAQEAEAABABT1maCrXWMK0m1ve_7YcZpPQOKz6VjxA9w.
+.netflix.com	TRUE	/	FALSE	1802991506	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1802991506	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1826751503	nfvdid	BQFmAAEBEK3ke6_Ge1vky9GNGQ9vTGFgRAOj3mxtjAAmWlyUN3wFxXoPkbR8RjLcITtmrXAuFNIDNaMHmb-alE1WGnli89c_ocNawbhy9SV4L6JtVxs0fMwnU7yrtKoae2hqN-si18GL_ZiUKJLjabothELSzP5o
+.netflix.com	TRUE	/	FALSE	1826751508	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Nov+21+2026+06%3A58%3A28+GMT%2B0800+(Singapore+Standard+Time)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=e55d2ead-e355-4a57-88af-f500aa49f721&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1780204118221&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1802991506	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+.netflix.com	TRUE	/	TRUE	1826751503	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRjLwBfjjMqVDtjoWyL68jpyTEdRwGAbgM.%26dt%3D1795215504743

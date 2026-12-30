@@ -1,0 +1,27 @@
+NETFLIX HIT :👇
+
+Country: NG
+Plan: Premium
+Next Billing: January 20, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: ₦8,500
+Extra Member: Yes
+Profiles (5): $, Melanin😜, Adeola, 𝒯𝒪ℛℐ𝒜, Mateo
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1822832567	nfvdid	BQFmAAEBEO3BdMQvkyAJQBcPOHPsPMZg-AyK8r22_tvG2wDHjIjtQxHpkGDIFy0lk02gAGKFU1DLULTpTY2GgvnoLr8imjJfylKtdly6ykBo5oOH53GFGAQMsD3l5dHSCHhRz96pJA7uta_dHNtRIGSn8DvhKCjY
+.netflix.com	TRUE	/	TRUE	1801249011	gsid	fc011864-5c43-4fa4-913e-62b99a6d570d
+.netflix.com	TRUE	/	FALSE	1801249011	flwssn	ad34b61a-9d38-45b1-8385-ed7e85812c4c
+.netflix.com	TRUE	/	FALSE	1829947821	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Dec+27+2026+23%3A50%3A21+GMT%2B0100+(West+Africa+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=859b35fc-0208-4e15-9acc-d365a223f65c&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1791296545600&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1829947814	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKZAz4jLmLqWoOXJwWwTEh1DcTUgnlQPHExqxnPx2G1C1vyOpRFDokZ0EJbZyp39qSRTFUXPSw8MoM7iV-DmquLvE4F1LaznqDNII082cj-iYaO9hJ327k6Qyo9OZqH-a9Tym1AwOrxLtSTxFqCxRztLWmdIwovD8k3cHA6XrO2MVKTGH2EFDy9ZpkIFJhFHYKwVS2l2-zsA5RP1btkYSDWSchT6LKytVY2Aae2rz_qD6C2ZVHW2iJvXWU3_i_pj2IU_2kuMi8Z3ufKGLlb7b5H-0cer1Oy0Xcc7j5pT-hLK2Q4XvTv5a0ofvxcXepuheRBlvLgWNTSuUG7Uk_BlWfVPfDkUGQlJuSBeI6OZJIzonFj2P7EytC02hcvpkMalo6M106QxM09EO6HQt-aHCbKQYDV9MFdryOXDAvosgSAByNJHzthqX-5zbjH6ZDpzu0QohOuD-ERQ63wyey0twsO3ijJCfHB2ivWbqcCAWGT9LzLbS9KUcYzalQBZFpHSRN6ydFnxc_0XBdrbkOk6Wenc8aE_0SrKOsj0gYYBiIOCgxisgHkNXnmb7kVIpw.%26pg%3DSRELN3QAIZAPXD7255OGMBGWDA%26ch%3DAQEAEAABABTIADREyXCdaxQ_jhyVO8UdG-NDWsl1IV0.
+.netflix.com	TRUE	/	TRUE	1829947814	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQ9TKoIWOVNf-cmBVaRehn6GZNvehDtTOg.%26dt%3D1798411815692
+.netflix.com	TRUE	/	FALSE	1829947822	amp_adc4c4	umV8kEnz3iWb15EEtLiw1L.ZUxBRkVTNU94NVdxQ3RFeW1iWEdVazgyRHJpMg==..1kasr06s6.1kasr591b.0.5k.5k
+.netflix.com	TRUE	/	FALSE	1806187817	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1806187817	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801249011	profilesNewSession	0

@@ -1,0 +1,21 @@
+NETFLIX HIT :👇
+
+Country: IN
+Plan: Premium
+Next Billing: UNKNOWN
+Payment: AIRTEL_BILLED
+Quality: UHD
+Streams: 4
+Price: N/A
+Profiles (3): Aditya kumar, Shivangi, Children
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1819813544	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Sep+01+2026+21%3A15%3A44+GMT%2B0530+(India+Standard+Time)&version=202607.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=64304a54-e964-40fc-8851-d15f0cb56be2&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&isDntEnabled=0&prevHadToken=0
+.netflix.com	TRUE	/	FALSE	1819813544	nfvdid	BQFmAAEBEHN-muHizLSiAugIt4I9B1NgIONJn1Rd1RBWl9EG53exKskrzKo87fn_NBWxM4go_HHPTZKbaSdGzaXK8tJk33I95ZRg9B6eOJznAr8iO5ZIwx5KnMlA4Wkj8rzaIYn28-EAvIZOLGB6zQxA9MhIMhhg
+.netflix.com	TRUE	/	TRUE	1828012901	NetflixId	ct%3DBgjHlOvcAxKKBCKWfPr2RD_7u7avZQpPLu8Oa8K0P6RNXgQ1Pzdo3jiiki0oW-kdvT1ZTC5_T22X8Cs5iPVrahfZiIm_d3U8qt2sbJ1LDqGk4WtM-yPHOT1cotRW0-l79-jzgtos1E3rTCUuWp7kzGXYs2F1M3x9Jnvc_WBfaQqWrBEm4FKTz-XcC7RXWAJmM1jgufaJrXQ6QzabpK-atSXRWRNenBYm--cCPlkdBw0QWP_0ZNBbERIfPozgVziRiaGA_uEHCl56mfRfZjZLGPIhVAdA9YGBWraoQV6pNlAo4LZXaKrwJfxZbgTdMhFW1a2kXjJL7npref3eXiJEUAADaZxFMxJxB2FuDj8d3dBzTz-Kz1Ow4mnQ4pAAwtOWbiAvOnxwGY-X3eof-w5cwx6gAES6Fl375EXp-2ZSh13zz0oxql5Euye_SABjbSF9VtsKcFl2zXx1Dy8otMMszh3KzFawl5W2xJ7QM-UqI-QCL4RscFB8kVVivrOydXflnPDb8XNY7sQTINs-K667vj0SbRaiAGGnFWide4XCQF4U6R48kFrVTkHdOqN4L7h1QkdoPUNnKe5tYeU7AYe5_w1fXSNrep_9oTCd0bf4PeuN0bVSzMA8oWXq3xfJdS9uQba1Nm11Wcj3jmHWUXBhOYJxMcpk2H3S6oCIw_SgTIRqOivN6EjhQw0uTPsPLJTy852_IRgGIg4KDGIBpTu9Yk1g3D1bbw..%26ch%3DAQEAEAABABSshcUhTZNeCSvAkCeohSGlm4gm2N6Tblk.%26v%3D3%26pg%3DYJNCFLTUYZGGRMTJOMRSYFVTFA
+.netflix.com	TRUE	/	TRUE	1828012901	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSW0F0fyRgIdKCenwUHJdEoWuJozLaa0OY.%26dt%3D1796476902344
+.netflix.com	TRUE	/	TRUE	1801251654	gsid	c804cc2d-161f-4483-ab4a-3ae65c79979b

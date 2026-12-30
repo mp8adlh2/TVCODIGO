@@ -1,0 +1,24 @@
+NETFLIX HIT :👇
+
+Country: BR
+Plan: Premium
+Next Billing: January 19, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: BRL 71.90
+Extra Member: Yes
+Profiles (5): Rajl3lik, Code:GWW9, Lindo, Ggg, Dat123
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1821741313	nfvdid	BQFmAAEBENPgQbnohIHFr9Wp93MCB6NglKvfHZaVch8S3eF0g-cs7D3GyB4ikFLB46PjZbr_BjM2uVb2EZN1QpO3rTihlYVB9qmBXkNB5jatrhIOZHvyCTwNm1WNLxe35fFiIy7b_2KaGlSQ95RvomAgazM7SmNh
+.netflix.com	TRUE	/	TRUE	1829418961	nap	BgjMwevcAxJJz-VGopAD0n34Fhe3d3fRmb0RMMo0NaUPzl3issu4aFKNYytON6p0s9_eVr4fwQ9UK15AEoLHV1A-AWKeQSxr6zLYsUDMVCWBkRgGIg4KDNP9GocKia2riO1d-w..
+.netflix.com	TRUE	/	FALSE	1826401715	OptanonConsent	isGpcEnabled=0&datestamp=Mon+Nov+16+2026+18%3A48%3A35+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=b4a7ae2e-81e8-4ba5-8a38-d3719497fbd3&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1790205313512&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1826441058	NetflixId	ct%3DBgjHlOvcAxKKBBsOFYCKqW0_GzhecxQjVc4SFMSTNPhQVboT94lsyvtrkEIBnGtEf80VlyE6lUOCzFOQ_t6A2OAQmg4AIjhB05YcClUwS0vl8tXsGiL4XtTh9m2LLdIn72zkt7u45V03-AqRjHZnNAi-lz5hxEBeFSVjgvV-o_zTv5hLy45ofMNF9KrIqj1tss_3Wh64ps_2-1xOMjRwjow3IG0CpET8HuaDV8f1M1HYJb_OtPsGqpfTX4Em7vtX3mrxgQRykpC_fuaPq8Jurxa2I0L1VZsXGI6CxLCbNIyxO5NDo5R8zNfVdrtxW3oZNQnDI0oM5JhpcuKJH3LsQtBvY1aJALuxth0LQL96AxkN_4oOjQWAFAu4XJATp1xLXW3e3X3FjJVIw1mvGRD2167qFsO1rMbTyHtfyCXv-S5ZuGIUYj92BKPYBFXyZH2sBXc3Nz33GC-qTSbYT6hwiIewjXUkBc6ZFJsnw661mcdQa54EeQaxqFVDTZ1GtprZ2NCBBIHQhTxVGnivXjsN0S7bAFyEt9PSyFVx_39Qgr51gQPsesEgRnriV9y6MYGniSO6JxUDbvwkMF99sRrFmLtbsKp9ElWo6M0yL-dYYggpwioVgendT4dVV9LMUNCXeUg9-7oLPSYIBwkAuHzx_8rhHJoCoeBjumpZ8U_DKvevqK6R6UmucZ_JTLP4Ll4O7-YprxgGIg4KDCQqmxTeshn7edUmEg..%26ch%3DAQEAEAABABTUbap0eXom0FSHFaoYzV9b-_IfGN0f06Y.%26v%3D3%26pg%3DLK6EYQ6CPBANPPYUHYFB4SJ2RI
+.netflix.com	TRUE	/	TRUE	1826441058	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSf_hOCKQqW8EALa_MeDwifLICwLT9XKRc.%26dt%3D1794905059175
+.netflix.com	TRUE	/	FALSE	1802681060	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1802681060	netflix-sans-normal-3-loaded	true

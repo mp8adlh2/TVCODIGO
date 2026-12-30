@@ -1,0 +1,24 @@
+NETFLIX HIT :👇
+
+Country: TH
+Plan: Premium
+Next Billing: January 27, 2027
+Payment: REAL_TIME_BANKING
+Quality: UHD
+Streams: 4
+Price: THB 419
+Extra Member: Yes
+Profiles (5): KHEMJIRA, PABLO, TAWAN, ANUSIT, LONGKONh
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1817813033	nfvdid	BQFmAAEBEBSGkmR96SdBykmD9M6t5_5gL7CPxI4HpwWmCjXeM2Dip79fFW2o-VKPXt3oxqUqeTDd5vFIUeqENOiMBQcP7_y-5r_mGzy6ma5USrv9neQ83PjGsUkuszrbZ3nEDbILpWiicPjz5jXGshjPgU0urcs2
+.netflix.com	TRUE	/	FALSE	1827147193	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Nov+25+2026+19%3A53%3A13+GMT%2B0700+(Indochina+Time)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=c04d20c1-3711-4de6-b21a-e0e62cfece9d&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1786276908387&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1827985136	NetflixId	ct%3DBgjHlOvcAxKGBOljh9n7n_pjQMnrAEyEEY729-XWJ74QUBBWgSA8ASacCUGkKdTLhiGlz0MqvX8l6tqYLDy5TIlKjS3tKDSUhfU3Fz29cQ6lrJCJy-teywVom1AZYaywkxsAfzXh62Tc21bfCMuQTCRMReVWMLfAMgP0e42fcepwFF78fgj42FE0DB0LB4afnYu63EelBTKFijZON8mVFGY9lCrBntrpjOIsRDCUkJUkdyqTyhkCfBAzFGHCsHdZTpKO78MGB2D747GgKIact6Mxe-gsH5szL4ekZt8MiO666-jglArvFIUkdnoQSE0AI1iAxbcgYzSVJe572f-4Autr47g0PPPxsqE58P6XPBqo9KPdHpYHQhCt_gEs_OSv23AocvQjloR9VWgd5YugqjihqZIODJg3N5WOVUPKvKskTwg2MgTrTPc3JL_2R3SAaRD53pPDHIPOY2gVeijNLt87iYKFMeKu5qdyKOf5m3FVk3lVcVrTPhA1cfCCnPtpyFEvDHBLdpBmILFtqo9ObwrNc5NmPLB_9t9G3zzRMuYR0QHNbIeHg2qLvqL1tUWh0A0Io_ckAirphmjBX-jUBueU26B19Xr5uYGnt4J4UT8alu9Ba0J4Lh6vjRBhlQ32RNZt4PEUxuZOetOl4vb25rTIvabmiz-GLSwjGAVlwES2KpQ-GMfOGJhhshFdSNxkGAYiDgoM8rVq3_AJaczrefQx%26ch%3DAQEAEAABABQ4ou3K8O75MMfSoK1U13xGcfHXbHTipJg.%26v%3D3%26pg%3D3HJZG22YOZBJ3KLG2KGSRHNXDI
+.netflix.com	TRUE	/	TRUE	1827985136	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTEaLbVHIV-Hd0AdWb7-9eAiqjd3m2eaq8.%26dt%3D1796449125711
+.netflix.com	TRUE	/	FALSE	1804225137	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804225137	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804225137	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D

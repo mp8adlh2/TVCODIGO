@@ -1,0 +1,26 @@
+NETFLIX HIT :👇
+
+Country: TR
+Plan: Premium
+Next Billing: January 16, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: 499,99 TL
+Extra Member: Yes
+Profiles (5): ishak, Betüş, Asafi, Selam ben eymen, Dabo
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1809292827	OptanonAlertBoxClosed	2026-05-02T21:20:27.732Z
+.netflix.com	TRUE	/	FALSE	1809292865	nfvdid	BQFmAAEBEDNweejCd-ecDUP6ykd3fYdgtD_jN4aCnJO6AdZsdf6RpbEuARhy58R4SCZmcFDSjhpiAjs5S5UYSBdEboKYulaYJf_QD9TUcBz9tA2iHPXLlyf1zR1UqurdP_HaHNRJBXRwHUZgsK1wVeFK-0jeRFzd
+.netflix.com	TRUE	/	TRUE	1826612006	NetflixId	ct%3DBgjHlOvcAxKqA3ja8i9xhwM3PA8rYTPMF5cophgK8v9-vkR18CHqkPMscTJo8VlZbxYX0szS4EX5O4AJ28cDT57oxJk2w4pxiwfvxDsCg7RZZPU9F9mwvaLgPXWKZtQjZs2fIbMZ9sTdfl3sa4qmC2QbppGJI7vjeIDRwj95JxkOQxS4ve6mD_grPQ18B2C3MAtExYIWrZiDiaaYKeoXeNi9P8PVJneDB6DVwbsN42SASze0NsdbRl5qF_EbcPYoHGZKnoixSaA8KHzocNkc2LS2Vt4skHe7aMXiuJttxVIvNdHGbh2ly5xqE83JAEFNaArs4-3vfuu7ysatI23lIUu_gCSiwOybkruHn60uiOmWcOJXRCeh0V42CzVz-tp15EItit63Bg1WSEAtVKpITUkOBStOmXRHUtn1dWl-o7PmWb5WpiG6vmW9C1LbCnlR8ujfkNXyw02WtIIuqdm0lzqXay6OnbGFwXSW3Jq9001_7gRFgnOqrNJbJuxdRdg-TbmCXCkVa0fIn7s4Fxmi9rWM169nI8569cToLaqOAr1X84h5w5W3ZRrkgsvN0rolSTbltxgGIg4KDFt701es795s01Silw..%26ch%3DAQEAEAABABSZyErSbK-jpt9Arvf7WmtPGBKqQ51gi7g.%26v%3D3%26pg%3DODA3YKMANNENJBN5CFLW476ANQ
+.netflix.com	TRUE	/	TRUE	1826612006	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQiK7LNv9bnw8zavG8ylOxRuS0gHB3jQ0Q.%26dt%3D1795076006580
+.netflix.com	TRUE	/	TRUE	1801251654	gsid	2404cfd7-8f0b-4d21-9d3e-aa5a3ef67ee3
+.netflix.com	TRUE	/	FALSE	1826622577	OptanonConsent	isGpcEnabled=0&datestamp=Thu+Nov+19+2026+14%3A09%3A37+GMT%2B0300+(T%C3%BCrkiye+Standart+Saati)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=f1e9cf27-2961-4817-8797-c16d51bee99e&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A0%2CC0004%3A0&intType=2&crTime=1777756828229&geolocation=TR%3B34&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1802862576	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1802862576	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1802862576	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D

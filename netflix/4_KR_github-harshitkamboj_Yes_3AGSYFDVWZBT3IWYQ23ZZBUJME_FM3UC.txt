@@ -1,0 +1,26 @@
+NETFLIX HIT :👇
+
+Country: KR
+Plan: Premium
+Next Billing: January 17, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: 17,000원
+Extra Member: Yes
+Profiles (5): ㄷㅎ, 김덕배, ㄷ, ㅇ, 키즈
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1804496813	nfvdid	BQFmAAEBEOM9eRxor_BD0waEmz4F_J5gJztv6I0gqvF5EZNm0MhuwQBYnoyljaPpxdw8QGGdmA2SqJtlnEy8qtDREdPvr6t3GjJTOhZBl-o5WTCcigEABfdQlQSuUShv6JV-LuheJ5fXsenF6yi1QINalIaKVeYS
+.netflix.com	TRUE	/	TRUE	1827437082	NetflixId	ct%3DBgjHlOvcAxKNBA3Ixl-RGd9KVbWmeGZJFY4G_yth2NHhASd1I2T9pnbsyUZ6naLTAzx-BPgbugZcbYo2aVxOqeVo8C8zE6Yp8mV7E8R-Qxmemg7hNQibUQMcFv-7jTz9i2nfpyIlvJCqQiE600KTzx4vLqaJvUsSxAx4FITr33eNZcDEcwPSkBWd7bxKwSd_6HdQ7Ax0k1e8-bwfGkOtG4_pkG-NZWk3hCw_ptVUrKfznlz9ubcpb39WYDrm1Fwr2QLKYP7VYWW3jOp07vxKrFixOTAQwucbUtret3-gBjkxIPiruMQLRz5Pt0zC6_AOoU-PPvrHJJGf6bZMBX1xIWKFzW6Pxt66TjnIjIX9A89yLnNx0838DekfQK91sb_CDLdTT6NbA9N-svTAaJExWjrKfMRUkf_Qe6aBdqrojmFquYm4yCXGBNUiI_VYhAscQ1xFSpIfpUGc1tZ-SeLgtJiZinGDtoHm4Nt9eWdYgGFE22hUtGd0rwINzAyPzZ37pXCCCd_9fbRYSs64tS35VT5iVaIM5BU8_z1rUXOJKw9HmUUgLdzkIFDyZw8RTAT8K4W3OA76rxOohw6CYz3O7q7KP9PA2WyiYNSIWLRm2PmU2qrPglOiKb2tsS0gbOu0O8-n_UrVilSZ-X4K7373-wbMp3DKq1MIVydQoy_hX6SRYHonIYV_AU5OwXpLcwhvx2S1PINb1BgGIg4KDMjbcvV894g2qroHng..%26ch%3DAQEAEAABABSJfOWf-G4NmeJ04pFHvbNwqrz6gQ-eQ84.%26v%3D3%26pg%3D3AGSYFDVWZBT3IWYQ23ZZBUJME
+.netflix.com	TRUE	/	FALSE	1827437086	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Nov+29+2026+06%3A24%3A46+GMT%2B0900+(%ED%95%9C%EA%B5%AD+%ED%91%9C%EC%A4%80%EC%8B%9C)&version=202609.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=2a2819c3-8682-4456-b12e-03ddfbbd9b0d&interactionCount=0&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&prevHadToken=0&isDntEnabled=0
+.netflix.com	TRUE	/	TRUE	1827437082	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQefp0k6gdft8jqx9SfYkL0FUa2axUbJO4.%26dt%3D1795901082544
+.netflix.com	TRUE	/	TRUE	1801251654	gsid	9766c31b-ffc3-4325-a2ad-21a896a22af9
+.netflix.com	TRUE	/	FALSE	1803677086	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1803677086	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1803677086	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	FALSE	1801251654	profilesNewSession	0

@@ -1,0 +1,27 @@
+NETFLIX HIT :👇
+
+Country: BR
+Plan: Premium
+Next Billing: January 26, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: ‏71,90 R$
+Extra Member: Yes
+Profiles (5): Irwan, Marta, ayman, Caleb, Tariq
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1805455923	OptanonAlertBoxClosed	2026-03-19T11:32:03.387Z
+.netflix.com	TRUE	/	FALSE	1805455958	nfvdid	BQFmAAEBEKpr-vhsvkoKLVNVnCQEgLtg9plXGgY0pR6iIUZfyxuZDCaIejBZntDrAN8S7dEIk_1ajGHXHkPb6mkyOPDAytfVesQXUxbdHL16c6ZWRml02R1U6JyylyMp8upXf4JgZ8eJfcmzWdvY4Tl9XPhepqhb
+.netflix.com	TRUE	/	TRUE	1826759818	NetflixId	ct%3DBgjHlOvcAxKCBP8phtV-b65-xcZ_XRIFIJ9QppDhjqaZi4nOQuXDFshFwGlp9rjUmuTR3KfV5cV5W9UfnxcTdhXPF1MgylW-lMY3ImCioQF_xyZqVgar9AH4LtxGHlJpoFkGUj3WySN_m0Bwclf3opHSoa2O5Cj1tp7Jew0IA0_xAm1qSzYXskKmudiEhvNPqBIXDcqBGCXx1zT-19mm2S70ePP3dkRKzGPBfr7prq5kDY35QPBmAu1QnHayHNSPzsZ19v1Ys03pk1UUlN5jXLpwSe8KPwm1Ut-INJy39ER6K0uAYaCiOFS1hEdFnoH79kC8CLq6KPBr6C_e2oJfL4qgbLVq_lwkhFgCfCF0o77MAZsDnedBQlHa7UCupshPU2TvpV02s1v12mYss-uqe9U1xqlqdIr7cC82bta8fZ1_HThc_FHdXtqSaIgJ0VtCzHubYdqE1audw0UVYNjY50dh7C5lCjdUUBYLn5YaqRsxdhq7Hi2R226wMEo5ukL_ravagxVnd7J0srOn3ifDDLnxEsgRJrmPqvZi82JJYSKLpqLKlDMoNEL6O4VnNXxXAI0BB1K7vThU_zEwzJLVXNhASXtQ05hNHVOg1CxbMTz9OQGASiwmI4zwqKkyNMSwehyf3vD9h5Gekrli1vYcdPTqN_9VkZl6XsmrUnfN4cJxHoe6SVYLphqvkCwYBiIOCgw8_p62ljKFIhj4uto.%26ch%3DAQEAEAABABSK5xIzyd2tjI8W9xnUB2QYDeCpYP0mwRw.%26v%3D3%26pg%3DJRCQGF6JOVGTJKDUA6DOKWZDTI
+.netflix.com	TRUE	/	FALSE	1826759824	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Nov+20+2026+22%3A17%3A04+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202609.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=9a473f00-d168-42de-b761-3fc571ea7018&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&intType=3&crTime=1773919923779&geolocation=BR%3BSP&prevHadToken=0&isDntEnabled=0
+.netflix.com	TRUE	/	TRUE	1826759818	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRj4b7x9muSPlDoZ7x35vLt_iTJK7Lse5U.%26dt%3D1795224035415
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	89be84c9-f842-49c4-96a6-ec6db09ab277
+.netflix.com	TRUE	/	FALSE	1802999822	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1802999822	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1802999822	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0

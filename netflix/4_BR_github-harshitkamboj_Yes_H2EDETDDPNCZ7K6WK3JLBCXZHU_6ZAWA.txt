@@ -1,0 +1,26 @@
+NETFLIX HIT :👇
+
+Country: BR
+Plan: Premium
+Next Billing: January 5, 2027
+Payment: DC
+Quality: UHD
+Streams: 4
+Price: R$ 71,90
+Extra Member: Yes
+Profiles (4): Beeloren, Mamma, Bixa, Infantil
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1801248999	dsca	customer
+.netflix.com	TRUE	/	TRUE	1801248999	NetflixId	ct%3DBgjHlOvcAxLTA_Kk7dV_hTnKhoeyIv1frQgxA4PFrc4VUEwaox1WHO1NOtiR0x0xlv4ngkjxIt5dfnrmk8pvDZUaWq4b2YrF4Y5-zg1twRj8oJqJmCwgS194-prq6xaw6MqBw1ml4KQ7RI3YniJiySlZKqLCaKE4_8o6roTFSyM3k-4DJGvL97oZ8rTTpAXvEUF-UwQPNG1Ex2sMdiVnteMROVjAOiKufAY1V8v7m-V_ypHPBvTC6lsM3t3P6Qmw-1p1jDVneWlktT8serNAbBj6lgrteY-eHLsS-iCmeXVEQpOQx7u-pkNDkS75_60oFJ-i58ZW7so_EJy-BSZkbMep7bVOP1-vqeFRv4kL9f-DCyvDWElaIXjQBlogBVlDU3e2dDOtFl5OAMdGwqVsvzfcD3UTelnhR2xfC76kgb9t3iZe2jpKmZGkMOVd5CECM50yfYH--JYkZcunlN1zjNGlhp7dtOXiMqSZF6yEdxPk-4lun4S4MlzrlC09znCq09QQvqjpz_YYiTWc5xzBL_Peibh97zukYWkpLK3sOzBuJ1KEfv9tlZIVn__11D3k6y25EYCco48JD_k989cs6rjaCm8snjfENu38xL5ExGm9id2o6NUyo72GJTorGAYiDgoMD7yRMrPuo6YD4BYK%26ch%3DAQEAEAABABRtgbQGuz3cIDwUAJbnDI9fhLt_Rzner2M.%26v%3D3%26pg%3DH2EDETDDPNCZ7K6WK3JLBCXZHU
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	nfvdid	BQFmAAEBEH2t_qGprnkwJU_GwDDpHwtgxu7Bdzh6HXQjXweA1Hriag_dt66ZnOqR5IYNW3eUzjeOhjSZ8vIeGkrJZ7fd23sjso7WwJiRXF2ajN8cv6OC4EIQbMgCyB2M2tgJM5BYDFq15_fkYFCV8XBRL8g_-2I1
+.netflix.com	TRUE	/	FALSE	1801248999	OptanonAlertBoxClosed	2025-07-30T14:28:11.719Z
+.netflix.com	TRUE	/	FALSE	1801248999	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Jul+30+2025+11%3A38%3A59+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202506.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=2919e464-2b2c-48a8-9efd-5da83951b517&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&intType=3&geolocation=BR%3BSP&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0
+.netflix.com	TRUE	/	TRUE	1801248999	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQsQfP0kfiDXIvW2qYXIrJ51HpxEryj3cg.%26dt%3D1754348773543

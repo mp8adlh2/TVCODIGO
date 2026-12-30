@@ -1,0 +1,22 @@
+NETFLIX HIT :👇
+
+Country: IN
+Plan: Premium
+Next Billing: January 3, 2027
+Payment: UPI
+Quality: UHD
+Streams: 4
+Price: 649 INR
+Profiles (5): Hakim, Vishu, Ali, Galis!:3, N
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1823593623	nfvdid	BQFmAAEBEHplyRRvQzBzaoomPxQrdOlgsnwaDf9z8LwMpnmekezraV0QOjHUduXyz8Pmn3sj_KITj4OrCuHlH8hOSQuoSik9dHO-4pF0u8YAfpQ4NVTazN-zsOf505107W9Kp9Gv23L_X8lPwxGR-xmg8UKFa7D5
+.netflix.com	TRUE	/	TRUE	1828586486	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKVAx226v8YpB3WpFOb9y7xVrhojx3d3Q4oXp0V84mvZhXUcNgT9O0wYl8dX62QuI8oRVUzdN8G7an4GLXMqyM9UWteIB2YgiIHJJ8WZOQKmU3RhldW26LLIIPqYfTYnz-QeulFZJVlQTc3XI24tbl2L3AhussTzQf55Cav39E4PZB0Q_rXeLQ0uuTEKDKTRNGHnesxs16TUvVRPr4HjpsjVBMCcI94xGcVhbt3U8p3Vo-9k4ssBDMhHMyzo48QCfORajZnoQ2Vj0CPbji059DcqTRAAJ81q2EElf1xW9NbYU7qJ8A4fXVxV8NoYiqyrzay4ca2JH1oeq1TUBhFHkax_rw_U7U94B82wq2kNeRcveGO2_xGNGfvnywX-eLrI7E32dpokptRa1HRfOXKJAz-WaQlb1r401UWdKY52yEmsWRK-DvSSCtOiGbCWiYYR5a0LAiCncm7X45KXkM3Ju3_VSq5ZeJ_aeJIh909jOxCE75P5srYt-Huv3uw6Q2-FFw7YAT8SMXFrrhWdvdgzppyZNVHf-5xvRgGIg4KDM6Nda7yXKAUl4HOyA..%26pg%3DBDM3QQJ6LBA6VLVCJSU7VCVUZQ%26ch%3DAQEAEAABABRdt_BYe4K3H2aaJMjEbrTHMnKEBbQ0JiE.
+.netflix.com	TRUE	/	FALSE	1828586488	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Dec+12+2026+10%3A11%3A28+GMT%2B0530+(India+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=9c31809b-1b06-4b6c-8806-381035f2eeff&interactionCount=0&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1828586486	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRpfuXA9tsTtUDuv8id2ueZXD2Xgwx5H6U.%26dt%3D1797050484331
+.netflix.com	TRUE	/	FALSE	1804826488	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804826488	netflix-sans-normal-3-loaded	true

@@ -1,0 +1,22 @@
+NETFLIX HIT :👇
+
+Country: IN
+Plan: Premium
+Next Billing: January 4, 2027
+Payment: UPI
+Quality: UHD
+Streams: 4
+Price: ₹649
+Profiles (5): Abhishek, Tashu, chocoo, father, Pene
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1826532768	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKlA-jkKeXNr7sNyXNNmLIj78-Togwev4YbmNlvgdLkNBoiROoYRXfJTdTELm3QzoLLs97g8vVdY0xFDtoR-JlMUYmp2gkAscBko53Rn1iDqELDbuDak6eqA4CTvLqwDmhNBWt9dc07VTmlQZJIdZxikQOU9pTB1Zxw3N41HKxRcXjN0OaZ631Rn9RvJw6pUvswulZUTDy2-JUuWTESr4M57oGP36xZtwt1LqcjepJG3ESgQpVaJqBQA_vDsXoV9uYJMnx0GUfsZLpNNSAymwMExWukJpWt91Rn2fP0-PaGpGuwL4YuD21whE9TywlJRjG1hylkO-9hquaVpxB4rqQoNs2FcNoJBUBbgAmLAoWZ5LCDNt4cx9SfVdHf1oJkCqbXk4yV6qQ0GaZPiWj1ait1JhONJbibiudPi2zH6ctQKeIUQOkHm_PqJsq4rG8E6EfMgpF_7i6GwQ2PT1tCev2tuGaQ6vXTFuS4a2ISCwdsU57QlYG5l3eaPMZgcltpyYfeAVTZKzFZFfFl_7PUpQ5Qf5PUU7GkKHs0P602JcQMPWcnZHxpc54YBiIOCgz_3anVj7Mc0bmtcyI.%26pg%3D2ALI732AGFGXVOWOEC7H4IW7LQ%26ch%3DAQEAEAABABTbiFsxd1BiSwupbd3UErusC8Semzdk2mI.
+.netflix.com	TRUE	/	FALSE	1826532770	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Nov+18+2026+15%3A42%3A50+GMT%2B0530+(India+Standard+Time)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=8137f856-aaeb-45b1-a6b7-6fd0dd2bcdcc&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1794996767603&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1826532768	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRtkFocrDeWHGoYNE69es7p8M9zhRILUNQ.%26dt%3D1794996767695
+.netflix.com	TRUE	/	FALSE	1802772770	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1802772770	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1826532768	nfvdid	BQFmAAEBEAqA41-q5_fUbkqZhec7LKNguMv_4Vebb1kfTip-wPdZlC3cheWljBhdNRuoXIffl2F_ATVcaRDq5Rq9AY16EeDLUk7cvZWCfQ32rIBcdafqdajjYTqqlPLmPWnu-eV6Z5ogS0nfi63Gbz5zueYFZYMK

@@ -1,0 +1,26 @@
+NETFLIX HIT :👇
+
+Country: BR
+Plan: Premium
+Next Billing: January 6, 2027
+Payment: DC
+Quality: UHD
+Streams: 4
+Price: R$ 71,90
+Extra Member: Yes
+Profiles (5): ROBERTA E MARCOS, OLIVIA, Pedro, selva, GenZ
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1831043084	nap	BginxOvcAxJJjPe6879DU37-S0g-FUd_OsOnu99QeApJxJF6CM8xeEaZ9uKEBqCMWAECHLUZcjAGvGaZwp9uwmIj6f7JmOabo1iji47kI0ntWRgGIg4KDMR-4PpEoRivZFGQHA..
+.netflix.com	TRUE	/	TRUE	1828019084	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKZAzC4026dckdMVDFNj9ZkKMv4siMrvKlUOVRvG1XROIaGb_HUKH9wLJgvXsZL3PL7TUxj9_fCVINXc_jNi7kDwr9IPUlSMVPb7p0Lt0lLT_AI-PTYcbcYWsZQkr8XLxgCWaaJRfuzZLIplzlf6SnmGorNEo_rl3lgU37sxonAGIsdpwriy3VO3UgJqcAY22aFf1mSU0CgwRXu1CXsjLj7kpghh_uEdPMHtJoAyjsWnMsiGPxqlnnd2Yk0zw97mDrfDFDtS4F9y_6wkG05mRwflnSA3f3_PJ7EOdZ-3kFWfdIXKyl3NElzbdIWpZoplYfcrVbbVWf_VGjOehnXi649rHIwv_qfj4JLkgcSHd2SILYLA1GZfi24n41g5QWm9KkLv78thGKslfO5-tVuNATEawFjULP3jAWtYOjY6kHdTN561BFNoaFushbHJF6SLAjVlYk87QyAkynKLYrgyvQohx5aK0XFAcTUxsMYRSNtkh-J2uaPIa3dwnkrvoNYIrNzxj7mnCyaQDW7jyp0aobA6z5-xvtxwjYqBz4YBiIOCgyJAYxmcjHeXiDIU5A.%26pg%3DZOBI7DOOGFD53PHV3VI2AEURG4%26ch%3DAQEAEAABABSeTFR5nGBf-M1uz68X8cRg5bmjRO11Hio.
+.netflix.com	TRUE	/	FALSE	1804288615	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804288615	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828019003	nfvdid	BQFmAAEBEL94rdQ3MamMsoz5xolZdF9grmcDgX6iL1bPPo5pVR9tR051OxPoxeW1kiVJHwoePma7eepyoIGVnotts1cENaTkuPFFYckaGH2SBCEfj1NVhUm53i6DQw9M0tndsjwQaRLEWUftLWhZktvkQf-B_osK
+.netflix.com	TRUE	/	FALSE	1828018866	OptanonAlertBoxClosed	2026-12-05T15:01:06.747Z
+.netflix.com	TRUE	/	FALSE	1828048615	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Dec+05+2026+20%3A16%3A55+GMT-0300+(Brasilia+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=2741af80-3af3-4d35-9b76-d33ba488333c&interactionCount=2&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1796482867258&fclco=&lastConsentTs=1796482866&intType=3&geolocation=BR%3BPR&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1804288615	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+.netflix.com	TRUE	/	TRUE	1828019084	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRFBa6EJ9n3CI-YIXvdi9kLxIFU2BGSIDI.%26dt%3D1796483126778

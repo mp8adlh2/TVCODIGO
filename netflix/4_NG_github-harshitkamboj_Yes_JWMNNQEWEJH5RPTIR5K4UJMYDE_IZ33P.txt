@@ -1,0 +1,23 @@
+NETFLIX HIT :👇
+
+Country: NG
+Plan: Premium
+Next Billing: January 10, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: ₦8,500
+Extra Member: Yes
+Profiles (5): 23m, Mai Ain Mano, Sunjatal, Irado Asanjo, Ir
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1827722403	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKZAxaWDitTOtRGqj-FITXrm-kqPQzLEbSAHx-BKmE8ydORXLeEwOOQWuhTMhtwyvqchbS6vxRl-aLcbIuKpCPjZtcqqOVfqKMwe5UbxAHipX9nxNUuMpij6-lVX6vgM_ZiwgnOWMuSh1aaS2rugvF5bFwox57AgxR88LTzZPHLGJj7ITZ8isN6HHt9GPMJVp0X5S7NM5gC7JbjHaVTrmGHmncZtCFwr40koPUMmCI2AG1Acb4y-eBzcW8uoW2fSXtmXRS-AdneiaMtxYS71PJVL6SG3fjyPQcu1CQDVt24tAAGYZfdHpC-WIknxuMegC4kFs7yUZly3NxbHlebtka3VE1F-3PWEa4opIJ5WLr0TTWlXju4HDlqgf-uiN0WGlJ5zHB1qEfh_6QUcci0-OEr30OeZZUAVwnIgBp1DpOXYoonR4lijT_nu9Iq52RXqvBNnhUI79pCGgYPYMuWc3YSEe0AOm-7FVqZNVzvCuJEIQWPpU8cwVUX1-h_FfhGoD9ip0y00NYS8B_-_q8pXFxOHPFD3mv-r8zxWccYBiIOCgyZ2A5zyIUcb1aKkBo.%26pg%3DJWMNNQEWEJH5RPTIR5K4UJMYDE%26ch%3DAQEAEAABABT-CHaT7ud268cy7uK4KQJ557Mpzh83d2A.
+.netflix.com	TRUE	/	TRUE	1827722403	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTFLW-YO0zkSsPlsQ-47P4ZNkcng2iQnyc.%26dt%3D1796186402650
+.netflix.com	TRUE	/	FALSE	1827722403	nfvdid	BQFmAAEBELxrf0ShsBxmCHwZMb41JOZgRYdljNUk10iMaKBlQYfFN6Ju5a6kwLVQAgKvbMQK9V8dj1ia6Qzq9-eBtrWwcBzagQDckzv8i114bJRfZ57_ijPvum9esU6hPuxsFJfQeRUG1Y5B1m7W5kl1MIICGF2t
+.netflix.com	TRUE	/	FALSE	1827741425	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Dec+02+2026+10%3A57%3A05+GMT%2B0100+(West+Africa+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=3347e5b9-c252-48ac-bd08-8f9df831d35b&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1796186330837&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1803981420	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1803981420	netflix-sans-normal-3-loaded	true

@@ -1,0 +1,20 @@
+NETFLIX HIT :👇
+
+Country: IS
+Plan: Premium
+Next Billing: January 16, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: 23,99 EUR
+Extra Member: Yes
+Profiles (5): Jann, Z1, Bartek, Yug, Admin
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1800911917	NetflixId	ct%3DBgjHlOvcAxKVAzH65cGavgUTeAx8ccf1iIUuEoMptDtKYnxbOPxOu3yj_hZyE10YRuqxzTEZLckmNviHPksWmB8iHY7XvkvEg-4yFjx1HMrwzk6zU-8D98EAm58bxB8J-Wfl3VXx8xDbc9XPVaIdomezCyWgIhjaEbwCqs_oZDJCPRVanDvcMAX3OXYrhBJFuBj050a6NP4J2IHcUBDaLMkI73RBR6onRaDpblkYYWAcceGFJEmAgYAP6yhQK3wDH86Zx3T9ZiU3lR_1vGQVFH37DBnp0m8c9zx1FuwSZvk2MT_EXA4VdY0-zNn4pt_ITGm6PBeYFXLIlW7PVT6JgsrDuAg_RqF8yfXmIlVXEXRKrDm03rgg0B3VBaOk3Knrlt0ExJvIztUPaPIZz9vndkcBHtdIsF0T7lZUSuBvDIr6EDZhLRikRlCv58t_NfLrOZo9ycSRwHXaG02UbcD6yj5pVTu5IPru1EvF2DXhbKEgpxl5SRl5zhu_a78A3Quoh7SwqUEUh0AaIDwUcikqH6nKSFH2AUoO154DpQ-whxgGIg4KDIBbn2T-dpZVQTRdzw..%26ch%3DAQEAEAABABRJDi3fjX4QQW34GbpKsNxafRwkj1Wz_mI.%26v%3D3%26pg%3DDOGZ4KHSUZFFRD6M7LDTPJD5GI
+.netflix.com	TRUE	/	FALSE	1800911916	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Jan+25+2026+21%3A18%3A36+GMT%2B0000+(Greenwich+Mean+Time)&version=202512.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=679482a4-4ee0-477d-b0e6-57b2280e127a&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A0%2CC0004%3A0&intType=3&geolocation=IS%3B1&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1800911917	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABS2fCfFmdp1Ymg4xUDZ64a00MWqlwG8CBs.%26dt%3D1769375919208

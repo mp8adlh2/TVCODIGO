@@ -1,0 +1,22 @@
+NETFLIX HIT :👇
+
+Country: MX
+Plan: Premium
+Next Billing: UNKNOWN
+Payment: TELMEX_BILLED
+Quality: UHD
+Streams: 4
+Price: N/A
+Extra Member: Yes
+Profiles (1): ?hhhh
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1815620412	dsca	true
+.netflix.com	TRUE	/	TRUE	1812596421	NetflixId	ct%3DBgjHlOvcAxLWAz51498rVNI4Sd_-lbYcW35cqqzHLtMxZ3yyNLDkqMbs-4xLhtVMAzoMW1XulZU0gdKF1pVaqekpYfk4aSqCrD7DDyKtzubK6KKpLXcNgUHTyx2Lq8KErNVT-7swS7Y9el0GyGU_D3cM9weMTI8mVREPnR2iqvaGTXNLmX7gnoeWQzAlU4KwJQikulpHyZNiQpcnc_6fSbSpfu69__vlKap2Fl9VBwWvANSEE_G5fOKV1yFWdiZQ-dUvTKLmuDs_hV4U3ZAKSuIGWkiE4xeiAsXr2FAau2CToHyg8LfxNX-YoV4gbFGyKfB0MctSdFqOZIlWrbEP4fpeBAxIyIweKxnvNSBLFvO1C0Q4usXJrUpfSMg_GkFZL4kYxOTJPzj3tStVrTZWObLKV7iXbatWg6nycgptHUeMbYjBa4MQnFD2tjZQ3HCoO1eFpemPE-exnuQNNr2jnldX5UfLgwULPRQWLGYyuRBn1ovEIc2wjln4PG6s5KUqrXWiJZmFe01-2AVFe1CKU5GlQhUFlDpwQKXjnfa9QuPt2H7ndz1qDCo50rKK35IqNykAphMlOO9NUNcajiOdvpBdGcVsKLffA-k1fG_0N36G0G9x6DXWc6ztNn3HA88ZGAYiDgoM6-UB5dQB11zbYgmf%26ch%3DAQEAEAABABRw61IuFVbVZIgeOFz26CSJmJFo9rW9biw.%26v%3D3%26pg%3DE32DFZ2HBREV7AIEKFCIP37PTY
+.netflix.com	TRUE	/	FALSE	1812596417	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Jun+09+2026+21%3A00%3A17+GMT-0600+(hora+est%C3%A1ndar+central)&version=202604.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=57d96819-341a-486d-8147-0f712850e68d&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&intType=3&geolocation=MX%3BJAL&AwaitingReconsent=false&isDntEnabled=0&prevHadToken=0
+.netflix.com	TRUE	/	FALSE	1800227886	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+.netflix.com	TRUE	/	TRUE	1812596421	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQPQEOGDcAePE-i-w9DP3-8DJS32Pmmyz0.%26dt%3D1781060418988

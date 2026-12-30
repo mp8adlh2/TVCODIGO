@@ -813,6 +813,20 @@
       "criado_em": 1789598580.597892,
       "expira_em": 1792190580.597892,
       "expira_em_formatado": "16/10/2026 às 22:43"
+    },
+    {
+      "senha": "STREAM#STREAMING@4984$BLINDADO*82!2026",
+      "nome": "Cliente (Netflix + HBO Max + Sky+ + Claro TV+)",
+      "servicos": [
+        "netflix",
+        "hbo",
+        "sky"
+      ],
+      "descricao": "Libera: netflix, hbo, sky, claro",
+      "dias_validade": 0,
+      "criado_em": 1795819951.868785,
+      "expira_em": null,
+      "expira_em_formatado": null
     }
   ]
 }

@@ -1,0 +1,26 @@
+NETFLIX HIT :👇
+
+Country: IT
+Plan: Premium
+Next Billing: UNKNOWN
+Payment: SKY_ITALY_PI_BILLED
+Quality: UHD
+Streams: 4
+Price: N/A
+Profiles (2): annetta, Bambini
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1814598816	dsca	true
+.netflix.com	TRUE	/	FALSE	1814218731	OptanonAlertBoxClosed	2026-06-28T21:38:51.984Z
+.netflix.com	TRUE	/	FALSE	1814218724	nfvdid	BQFmAAEBECeA6c4Qj-B0P_9ayw8ONSFgpHwUDVnBF0hHBxtNWKvkRqEI6qkJcRtNFbIP8dn8c_aFStqWhE4bq1scyO4pgzkNDYhpTi_HA_L2E1EuSDSPMLNw-L8IFvoKHLDrnouPjRsvFJQw4Ykg1rt5_-4J2EYI
+.netflix.com	TRUE	/	TRUE	1829340239	NetflixId	ct%3DBgjHlOvcAxKDBGJPCk_eu7OIXAEatBDYq6OTVHzZtOPCKJV9ZPIoB3i_-u52RrJZ8G7Gf2Q1peTfIji1O7WA4DqlLuC8d-fuF9MJUYP9BHN0yff3CM_6MJ-lMaGAfSGS2owx4GVR9N7W75lVTH3kHJRqLWPKBKFqBg6AA99ZkeyereA9RaBfAwPiysjDrbmZY7LsUWe2yFgK74Qqk_GE9mfePFheQNG-ABFXk6r-GRxcZrEJWKfYoxbAirf2Hl7wXso29TijBGQX0MhgXPLEL7KmWc8awCCmWRGkP4dKzDfsTVLiltLzIEIWpB8cM8vqUTSGGr5NU00E-PSX6GDBSRiwP5TXMuye2SnkYpP-jwH8mcP1psbQpewYd-ZaYUxeSYPNRnvAhobomWe3TZojdLlEHJxBtgZL2kUTYUECoW0kHqye7kC4amu25iTVB_Rk-e-M6oRrk38CHwXeNx1Xw7RWLeItjD3PYBx4DCxfAmJTEiTCRQ0Ajl0ADvRjocODOCRy0w4FG4P7_xuJjLAmE7SSpRJzY8kM219lmoQf7xVd-ApqemicLnn00miYzaUKBdqCOBjzE1UcSVFH5v0n37Av8qvlXQT4MGYGbQNvCFlpaU8beT-QbbOmeMsQPSppCdZzA80SOnoT2ZtsBidhEdAkCF_PNuZA4w2ire8wN00pWSsFulxE0SbRBXk9GAYiDgoM2I3tvkULPC8X11yS%26ch%3DAQEAEAABABSftUXP3gXPz_cGLn1XsPxBsyk06bo6Xvs.%26v%3D3%26pg%3DLOD7C44BGZBUHBN54V7M2ASF7A
+.netflix.com	TRUE	/	FALSE	1829340241	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Dec+20+2026+23%3A04%3A01+GMT%2B0100+(Ora+standard+dell%E2%80%99Europa+centrale)&version=202610.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=5b7a8fdc-6e21-46e0-bf57-cde599493abe&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&intType=1&geolocation=IT%3B65&prevHadToken=0&isDntEnabled=0
+.netflix.com	TRUE	/	TRUE	1829340239	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABT7xbhjj1lCbD0-74mgSnYzlliiAi91_oo.%26dt%3D1797804238571
+.netflix.com	TRUE	/	TRUE	1801251654	gsid	f3c8b203-bde8-4465-bd34-2bd071ded12f
+.netflix.com	TRUE	/	FALSE	1805580241	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805580241	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805580241	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D

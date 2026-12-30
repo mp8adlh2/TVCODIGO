@@ -1,0 +1,23 @@
+NETFLIX HIT :👇
+
+Country: ID
+Plan: Premium
+Next Billing: UNKNOWN
+Payment: TELKOM_INDONESIA_BILLED
+Quality: UHD
+Streams: 4
+Price: N/A
+Profiles (6): ??, 𝐃, E, F, Sasa, H
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1813225394	nfvdid	BQFmAAEBEHQyKi5tdJ1Yk4uujcp2SCNgEOnxTdov9_fmH4433fggZ02hQSbtHGiiCS13RAIlQiUSgRf65p_MSg3kJTdiR_GDkg5uHl6Wbk9Q_FS67eCueTLQHu6A-bxT5n-qIEppB6-me5_RJ0Ed7Ibpf6P9Go--
+.netflix.com	TRUE	/	FALSE	1824996045	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Nov+01+2026+00%3A20%3A45+GMT%2B0900+(Japan+Standard+Time)&version=202609.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=c1786fac-218e-438c-a1bc-6571a9d410ea&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&AwaitingReconsent=false&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1769146599172&isDntEnabled=0&prevHadToken=0
+.netflix.com	TRUE	/	FALSE	1801236045	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801236045	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801236045	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	TRUE	1825095371	NetflixId	ct%3DBgjHlOvcAxL3A4zNZ9HTdIylMBUzBuxSjKb85FRUS6eQ-zPQHL8XPpedOtI2rcpopk9dMddOdM_2KiYBmaehiqb-3lDsDaAfsoBqMxeSc70XuzfvIqhDUSPaSPRXEMbeUqgAbSUSKrG6xvfwDiNfP7hc1UUy9Bo7Q-ifnvUoHl7h3ZX18eeqPq-ewWZ8baLOB_mSRmSXlnA7bH-ufiY2jxMk19VHdIX1QvC_GrqPQ831KarPYxHuzGmpzp_7C23i4n-Rm0m3Qj0srtn5ygGVxAUDxMqaRf2IoEWm-D4Ok1nVj5XiECiVhl-B_bFuYDJqeCdt4HU2Cq5TEDGJboRcltHqQVniF57ct4DvDPE350XsCbABzqpMIXOBWh6CdLpOCR4YSGh4v19uOuYf6ND2JwqXShSF7BRHD7-wpYonqD1c17TBjqpwDtAM09Yul_eSMyl_DgWibyxA_-4-SRjA0RgdORexKlLMG8PnjkvzQThPz9kb8jaixfbAHBR8uQeTY-txZqEwP1ZYdcgfdmJYcXK3z1tt-f0fxmT8ZypFflGqbWwRiy13Le4-4inceyeZFL6YHklcubPe6ajfrPLgkLuZZl-xIqRc2Q4YpgW6kGKKNNaPZSCVImsW-_ItiKI-LWcjDq7t1iHLk5xti7_Dk2-q9oBXndGVNgwnzHp7cyONGAYiDgoM5XHPubCcIAItq7BD%26ch%3DAQEAEAABABTcYH9zYPnUQ9-MYZm61G2iZlV6uSol2cw.%26v%3D3%26pg%3DNTGT6MRRT5CM3HELKESIUQCHGQ
+.netflix.com	TRUE	/	TRUE	1825095371	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTeWlVGI2BYqp_g1Oks6XjQsBT_08tem3o.%26dt%3D1793559370501

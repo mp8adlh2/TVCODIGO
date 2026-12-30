@@ -1,0 +1,24 @@
+NETFLIX HIT :👇
+
+Country: IN
+Plan: Premium
+Next Billing: January 1, 2027
+Payment: UNKNOWN
+Quality: UHD
+Streams: 4
+Price: ₹649
+Profiles (5): Wichtel, Shagun, Tahsin, G, Rj
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1821063546	nfvdid	BQFmAAEBEH_p2Tqd_hc-aY7xFVQR-F9gkKoeojbbxHbIDDhUdbjhK6QgCibvnx5cRGETVPKNHQR1XoasDoeYXsed0e74jvmAL2v0o9kf_yX_NG6FEH_datPBolw5Vjoc7RlxF50iav7Y5wQQlhtnHGk5lpiRRS9j
+.netflix.com	TRUE	/	TRUE	1801251654	gsid	2fa5f816-196c-46a9-8176-1be162bdc22e
+.netflix.com	TRUE	/	TRUE	1828012242	NetflixId	ct%3DBgjHlOvcAxKNBIQxK8l2HYO7EUySO6CJv3TBbbMndBmnxzXTj0u8t3eQCbuE4-C-ThjAUvqZ4CaK9v2hIKb5efH5YG9mTBNUwwqu8d52IY5mVXfZ45HKT7ZwUfEOcADzMecXjjo_K29NthU21Ns7R-B_hNYbpXdiBS8ue-gcjw9nN-YdjCq5B7LJUaxtBBCGltchJdbLFVhb4MRy1tadXOpWHyOQRx0VZw-P_CURZUgQ2lsDbvjocVfxXBhcug2o0B75Ksy33RIoQqRR4YhEnrR1WlPNHxwEZK0Py74xwtgPVfDt1TD3P8DEc0vkWhTSdO9cqUzTOxNRLym1BnsF2rTmGqcB41pqdBdRujsZsW0Px4xPZfqDZeOYyMQexBq-iXK4WpAjuzyEYEYU3fDRRbuL-oxhQs_5Xigw-TgS56MaJbrHEps3P-oTPX-pZEj5XK7oot5aIunpzm2FOWUHjm-qAH4NzajThDr3VTkQIHfQriRSym88Wv6XssyZkG2CUgVDuKvYqvq75EZg3gNXx-63hngzm8xCb2lislJ0zPlvO4pHoD8xrADiPX1biYtDxgPhjAjMWOPcz2R5JyVVYXcf22Q3bPo7i4wdSu0SsrMmVtcZ0QwkNU4gKn06AoagiDwFtGE5EnAg3uURBrnIHQ6cfTPhC4ca8dBeJWUaAfNWCyZOac1KzlYk6VRdVtrF2IGuTRX2gxgGIg4KDD1j4VLFbtbt_D_ePg..%26ch%3DAQEAEAABABS0nJOqS7xsjsh9ABhWDVzWNyqUmSouHLM.%26v%3D3%26pg%3D3DUTCHR2ZRCE3GRLQIF7F5I3HQ
+.netflix.com	TRUE	/	TRUE	1828012242	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRH7oZ92xnSeSUlXRK1RFnUT9xQw33fuMo.%26dt%3D1796476241909
+.netflix.com	TRUE	/	FALSE	1828012316	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Dec+05+2026+18%3A41%3A56+GMT%2B0530+(India+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=4e2325bb-a3a6-470d-9c16-009629f13261&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1789527546200&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1804252316	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804252316	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801251654	profilesNewSession	0

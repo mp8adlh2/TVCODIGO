@@ -1,0 +1,26 @@
+NETFLIX HIT :👇
+
+Country: IL
+Plan: Premium
+Next Billing: January 14, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: ₪69.90
+Extra Member: Yes
+Profiles (5): חני, נועה, נהוראי, אפרת, עילאי
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	280c6573-df75-4241-be81-639c9345174b
+.netflix.com	TRUE	/	TRUE	1822180370	NetflixId	ct%3DBgjHlOvcAxKIBPr08vnO_WSAoZsRi99XF7vhIK0_ARcbuXpo-2wP7bEpjbgvlBROX2kKRytjEQbqYbMZH6pRgXww9xh7etwOSbFkNR2Wi701DAzITTemi4ilyjlYVVjiXBJw4VYXZm-u1nmbx-_UY-P4DeYkAuqO2DcfWGeM528mmoQY9ypNM4btLIdRCo4RWN48wo-ygWkd8r_85VCwcZ3i97_PItzy8-bs14ph7u8NaX94PKFn13t7H6nfE68iZ9QjkqlegG9mdwIIKdv4CcpFT6IcHko330myMSeEaYVVHgHhTAkv1g5IE0_EkQ9rwJknQTTfVzd43x5R-vFbcicnPnEoy8D78uKgU2KGaMFmYM8mGOH5UsLe5Iexp5kMiLu10dlacxV2_VjSSL7Aotua2FaAh_M3c0-blIvc2OVdY-2hRvJoHnuVQv24vD4Eyix9-lNIYXimF2DeB2EHux71_UsqacjywuUQeyasMfBTpES9HXOR9dV9bJDRyNsGm2bPjOHB8V_GQ2Kdpwv8-1z7l5A5FKgEJhdRizsxiXHFKwz5FU-K0fWLHSB5rbEwB9UaUvCGHJI6oefLEI91eHbOuCVC9NqsccXXAzAkSSHraFnDpaQfZi97WxaOqr0pPU8sJLyS2wkNl_Nmier67jdx37lASYKBI6qZK9gaRLTT1LTZOkYwpBcF74LUMSSBIk8YBiIOCgz2e7WbofoJtSyEcmA.%26ch%3DAQEAEAABABR7TKHR_uKieRG20RxPnoieNo5QG4mxNbs.%26v%3D3%26pg%3DM7YI7XUQYJH7PPCNCEIOPBJMFM
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1819411253	nfvdid	BQFmAAEBEAhR_AGVje7HZEx_XUItnP1gPDaKFQNAueadPr7-J_KTX5PHhjN_r3q7qEpO_FqU91jqfTlFFA1RYxjYulZiCHyYyk_fsF7RGhSQeGh62qEg_2zP87LrnLlONf2SXszvOXvoiLFOXbcmkk6N7p_r-KZh
+.netflix.com	TRUE	/	FALSE	1822180371	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Sep+29+2026+04%3A12%3A51+GMT%2B0300+(Israel+Daylight+Time)&version=202607.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=93fd2797-15d0-4070-8488-2a30e8c311e0&interactionCount=0&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1801248999	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0
+.netflix.com	TRUE	/	TRUE	1822180370	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQAMBtrCz9bJth9dLWucEgVT5neBnWIpao.%26dt%3D1790644370650

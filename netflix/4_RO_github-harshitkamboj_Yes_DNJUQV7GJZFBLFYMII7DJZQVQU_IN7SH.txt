@@ -1,0 +1,23 @@
+NETFLIX HIT :👇
+
+Country: RO
+Plan: Premium
+Next Billing: January 30, 2027
+Payment: CC
+Quality: UHD
+Streams: 4
+Price: €13.99
+Extra Member: Yes
+Profiles (2): Edy, Kids
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	FALSE	1816886208	nfvdid	BQFmAAEBELHwqhh7omR2pFKI4wG6eMJgupUcDYi93rVsm6TF_rCemq4O7ThPjI0zLcD8wbCIfW2BsL7E0eAyPSLwUNKbcyollLjs73lW4IY77CI32NGD3LXcppscudlT2fIGzke5eUSYtxeTqRq5kTYm0IsNMbxX
+.netflix.com	TRUE	/	TRUE	1827676058	NetflixId	ct%3DBgjHlOvcAxKGBKXyESd2UTOiD5kSCFwMOpF6U9l-9r4Qmk6bTtzGq-D2m-GUZyuoipn5ZFJMutRBEWFrwJ4vECb1hxARcPihIaRQfB8Y5dAHXMTLVcOxIWHzT4VYphyKlsT84ozA62S-bYbaZ3ArOZc7NxIH2phVloPkcFQHJwRthiAuWqVmPI61zb06mQkzo4QIpW-t4hmvErXdgLzwNDtWft9ri_xmUJrdSfXij4bLjwCrv0NMtty53xF9CnN-5V88uSNva-eZUobRxLAFfW0s4R5TlKnbf_mpxNiNQ8AEmWesQaNouQkKQ43j-An6ZAGCWnc_twC2WfTcClmAb54go5D14afApjCyM6v0kKsPykkR0o5bbPk-n4wBAnUTS0ikyBxFPGRNTAbsyi3E_C1V4yq7OWIn9QGdkp8vYGBSVcCm3CNusWX_CBtdQJ_UF01jrVuLqNyHUys9aEjGEj9Q-IO_n8mfA2DsuBRK7hroCm7sl8NPhVWa5631s_6kbSBvh3QHE3n_1g5oi1mNcWNUQ9ex1XT2IKb_rXJSvbVtPeacZSk6EBMr-7gWvbDsBGnGUzXG68xnFZl9-LS1h6CYOcknh-Zao2hX-e4R4GJOlUhVZvQqrNVqo2Qi8V0OJwTapy3CbJ9Vw1WEd1oWZCQxnGjs6e3lqNiiQN5_Eu0LBc8gHN6q7ZjZnAUaSeLpGAYiDgoMN8jo1k0bZZxZjWEY%26ch%3DAQEAEAABABQZmXbQUPvF7qxDjNA-aFIIm5NMeu5_kr4.%26v%3D3%26pg%3DDNJUQV7GJZFBLFYMII7DJZQVQU
+.netflix.com	TRUE	/	FALSE	1827676059	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Dec+01+2026+17%3A47%3A39+GMT%2B0200+(Eastern+European+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=15094198-c72e-46f9-88d1-11f72102f22f&interactionCount=3&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&intType=1&geolocation=RO%3BCJ&isDntEnabled=0&prevHadToken=0
+.netflix.com	TRUE	/	TRUE	1827676058	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRW18Yb_mUBumnLE4wxSIc7QX-WiDx8CEk.%26dt%3D1796140056495
+.netflix.com	TRUE	/	FALSE	1801248999	flwssn	38d376b0-a781-48cb-84a4-e77c2574cb92
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	bc6b03c2-7bcc-4382-81cb-18fad2dbb88d

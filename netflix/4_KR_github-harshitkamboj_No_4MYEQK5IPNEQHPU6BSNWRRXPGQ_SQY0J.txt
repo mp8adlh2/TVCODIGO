@@ -1,0 +1,22 @@
+NETFLIX HIT :👇
+
+Country: KR
+Plan: Premium
+Next Billing: January 10, 2027
+Payment: KT
+Quality: UHD
+Streams: 4
+Price: KRW 17,000
+Profiles (5): no, Orange, 빈츠Leyna, PAKU, Zarek7
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/	TRUE	1829118436	NetflixId	ct%3DBgjHlOvcAxKDBNaYmixur50lv8N3pO0_-Z_UK6UKm1RnO3e715ub8DwjDV4C754QjdhD0DB-jkKn64lerAJSNbYObxeKFjuYBl5z_Ta58fEmFvxLz_OdiPayrnwIJ_QPrOp9TMFG46AMiblxH4_AA9j9TzcRfpsNd7O0BgzOVxR8uCAM2fmd-s_UGpXYzYEiOvVtFAhtWrbI5hvfIqxDz4MnT54bB0HbaLKrpjXiJb7bOGOCUQj6sR-_6Bpg7DnhBW4igP6CZN7Jtq3yL8470FsBQgvuSs32KbwnPmDWD0DyzXoCMlw9g_JEmurMYlfKscah0QtZzg8IlHozlId4noi1thoLZdn62jtdflu1Bcc597MR125dxziohgHDBc3ge3EtX5JMCobbZM4V_x1uejubl3pgX40d0pYOoWmKFSZQ6iNIffLLOL4ar_ZxRxFZqino8X6rkkOLUmy1KkqkMamkFyhLKmJ5rJwP2IZS1ZK590J6K1FiE3NKtMYHl6iO8SKUVFVGgbw3pP-Ydk7Uyq-PZmEZqq32lOILWl9W6J75969kWBFrE3MPGXKb1Q6y0ou7qnlvdxNSFeaa9ny4mw1bTDlgqG9fyBHCWeQNJmSPtrtWUzV77V6oGw-e_u4alUIzpOsFgEmNjxPXVuQzd-fFhbAM_3wvdAqDmcg67l1PcSPhnNpI1PgzecMvGAYiDgoMcF7fR-jSlWWlDO7J%26ch%3DAQEAEAABABQSwGD4w49FNlrPq8J519v_j87U37DDoTI.%26v%3D3%26pg%3D4MYEQK5IPNEQHPU6BSNWRRXPGQ
+.netflix.com	TRUE	/	FALSE	1805379897	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805379897	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1824367156	nfvdid	BQFmAAEBEBelcbInYlvhGw8ascqH9XBgMvXf1X9ew06h5cgUkmXLKnRLxOlpQc7f7BT1zTXzeVtDhwl2JaZMdQbGIzdovDtYCUJqk8KfyZRpv4Qvjf_0ZKWbTgsfvG6oi_mmtQp6zrpk40W1UWGxwwJkHynaoF6C
+.netflix.com	TRUE	/	FALSE	1829139899	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Dec+18+2026+21%3A24%3A59+GMT%2B0700+(Western+Indonesia+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=b7b665e1-0c9b-4f5a-94f2-12587c75caee&interactionCount=0&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1829118436	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSMOFg7XXmZn6HAv75yNlz3Da80nnZrmc4.%26dt%3D1797582435905

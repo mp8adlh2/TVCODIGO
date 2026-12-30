@@ -1,0 +1,29 @@
+NETFLIX HIT :👇
+
+Country: TR
+Plan: Premium
+Next Billing: UNKNOWN
+Payment: TURKCELL_MOBILE_BILLED
+Quality: UHD
+Streams: 4
+Price: N/A
+Extra Member: Yes
+Profiles (5): Y, Lalit, AD, Nata, meow
+
+--------------------------------------------------------------------------------------------------
+
+Checker By: github.com/harshitkamboj | Website: harshitkamboj.in
+Netflix COOKIE :👇
+
+.netflix.com	TRUE	/title	TRUE	1830772827	dsca	true
+.netflix.com	TRUE	/	FALSE	1801248999	flwssn	894f165a-89bb-4eda-b081-0c45f0de9884
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	d6a170ee-4ab4-4c3e-8eff-28ba85c6fdb4
+.netflix.com	TRUE	/	TRUE	1828739578	NetflixId	ct%3DBgjHlOvcAxKTBI_rZXrAo3gPgQrKZg0CdYQWrZJRB73DPpvkc-To4kmUQbyIbjnZp8SkYNGobsCbVB-MnCWY_65wW2TNiry5Nl9xVarKtwt_W_8AGGlRmluLJf06WfAIarNB61PqazywUd9Su9J2JCBoSHvKqg1iJ9BwKChPzKNF5CghMyrq366JrgITx-CGuWAj0jAunuNbsf0SJ4tlipO7HjBEjeJgYarKlWf-QJpjqgRGGCACiMGbNZOGKQmCtHqCHFj2ljoMwbwHQVOkQOrM1k_s9-P7bMy_hGKbuEgwxl_MFSrtNw7gIUcob67GSQvqa1ZtS_PnG4tKxTiy2ZKMMY8iwyFUt91HM6W14QED35shXxjjT-JjtxR6jxRgk68lqIIv0Tca0Gp9eyfwsZIvmbbO0jk2uR284AtCC8q5VbR_gJwrCt3fGdJh-Q9jtQHmA7z0nncmo_ip2iExNHkR2WEZg6EcsQKMRsiko1uS3cU6ivylYPfQG31E7tZoIJn8bYcYwaMfPS_Osg3132vk5nV6zaYG1lh95jZAT6SGpU-oj4ram2gCC1_MEl2rUbp-r2mO1jSZnIzQVn4V1p5c-AEZHVhKxh3R3eLghP49rgfijpyjiTpIKQwCahSbcydOMShzSMmzJxU-GcKTrHgcC4UTKl0dx4Jd5h0B0ZQc6KG7RgoA1aJoWJY2eEA1s-Zq0ArRDr7_05CGkRgGIg4KDCDYDeflFEDlk671yA..%26ch%3DAQEAEAABABS3-7pkpKRIysJgDkv7U_Jl0nIN0dnFlpU.%26v%3D3%26pg%3D5RP6ZZ65IVBKXNBBCUYP62NSIM
+.netflix.com	TRUE	/	FALSE	1804979575	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804979575	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1825717068	nfvdid	BQFmAAEBEMQjg17KSwWUp-pFtzYC3i9gAe47TZXzh4Ddqw7eJqnhEO9G3PN-7Sm-DKb3b262cJgkTFwDQJ1f6tSrIzoGf_HbuGkTFDmo82S-kMEHhPb5rGxn7acM2SzrDYfuERW1zgICG5--XHEW8GB3qJ4n5YAQ
+.netflix.com	TRUE	/	FALSE	1825717033	OptanonAlertBoxClosed	2026-11-08T23:37:13.653Z
+.netflix.com	TRUE	/	FALSE	1828739578	OptanonConsent	isGpcEnabled=0&datestamp=Mon+Dec+14+2026+02%3A12%3A58+GMT%2B0300+(T%C3%BCrkiye+Standart+Saati)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=7ad2449f-cd81-438e-ace3-584d091e1498&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&fclco=&lastConsentTs=1794181033&intType=1&crTime=1794181034293&geolocation=TR%3B06&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1804979575	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0
+.netflix.com	TRUE	/	TRUE	1828739578	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQL50VZHnEkXn1bkzQUsISw9RJ8ZeYnPMM.%26dt%3D1797203578377
